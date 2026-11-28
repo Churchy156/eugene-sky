@@ -168,31 +168,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-11-28T04:48:03+00:00",
+ "updated": "2026-11-28T21:25:29+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-11-28T04:48:03+00:00"
+   "last_seen": "2026-11-28T21:25:29+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 23,
+   "cust": 1,
    "high": false,
-   "last_seen": "2026-11-28T04:48:03+00:00"
+   "last_seen": "2026-11-28T21:25:29+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 1,
    "high": false,
-   "last_seen": "2026-11-28T04:48:03+00:00"
+   "last_seen": "2026-11-28T21:25:29+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 9,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-11-28T04:48:03+00:00"
+   "last_seen": "2026-11-28T21:25:29+00:00"
   }
  }
 }
