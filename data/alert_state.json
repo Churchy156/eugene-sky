@@ -84,20 +84,6 @@
    ],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.8b9c1a4084b7ce8318dcde2a8c4b07f9b09e4ad2.001.1": {
-   "event": "Coastal Flood Advisory",
-   "first_seen": "2026-11-21T22:06:42+00:00",
-   "last_seen": "2026-11-21T22:06:42+00:00",
-   "refs": [],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.8b9c1a4084b7ce8318dcde2a8c4b07f9b09e4ad2.001.2": {
-   "event": "Coastal Flood Watch",
-   "first_seen": "2026-11-21T22:06:42+00:00",
-   "last_seen": "2026-11-21T22:06:42+00:00",
-   "refs": [],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.9c0462cfc0443ca07039faf4a49b54458cd3c80c.002.1": {
    "event": "High Wind Warning",
    "first_seen": "2026-11-25T22:46:38+00:00",
@@ -109,6 +95,13 @@
    "event": "Wind Advisory",
    "first_seen": "2026-11-25T22:46:38+00:00",
    "last_seen": "2026-11-26T14:24:19+00:00",
+   "refs": [],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.a08a86c4f5721f42daa49b56cc9efc05b21e53a6.001.1": {
+   "event": "High Wind Watch",
+   "first_seen": "2026-11-29T02:27:26+00:00",
+   "last_seen": "2026-11-29T02:27:26+00:00",
    "refs": [],
    "seeded": false
   },
@@ -168,31 +161,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-11-28T21:25:29+00:00",
+ "updated": "2026-11-29T02:27:26+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-11-28T21:25:29+00:00"
+   "last_seen": "2026-11-29T02:27:26+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 1,
    "high": false,
-   "last_seen": "2026-11-28T21:25:29+00:00"
+   "last_seen": "2026-11-29T02:27:26+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 1,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-11-28T21:25:29+00:00"
+   "last_seen": "2026-11-29T02:27:26+00:00"
   },
   "pacific": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-11-28T21:25:29+00:00"
+   "last_seen": "2026-11-29T02:27:26+00:00"
   }
  }
 }
