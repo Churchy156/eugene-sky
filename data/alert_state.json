@@ -30,24 +30,6 @@
    "refs": [],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.356ed8591a37177af660d1c51151a10f0d9477c7.001.1": {
-   "event": "Coastal Flood Advisory",
-   "first_seen": "2026-11-22T09:53:28+00:00",
-   "last_seen": "2026-11-22T09:53:28+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.8b9c1a4084b7ce8318dcde2a8c4b07f9b09e4ad2.001.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.356ed8591a37177af660d1c51151a10f0d9477c7.001.2": {
-   "event": "Coastal Flood Watch",
-   "first_seen": "2026-11-22T09:53:28+00:00",
-   "last_seen": "2026-11-22T09:53:28+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.8b9c1a4084b7ce8318dcde2a8c4b07f9b09e4ad2.001.2"
-   ],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.3ae582945f1f2353264491f3bf2a438bac9f9854.001.1": {
    "event": "Coastal Flood Warning",
    "first_seen": "2026-11-23T13:07:37+00:00",
@@ -81,6 +63,15 @@
    "last_seen": "2026-11-24T10:29:36+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.275be10ce47ea2d262918c399c31cfd17fca05eb.002.2"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.63923a561432d639c2fe526964b0f02a265d8b50.001.1": {
+   "event": "High Wind Watch",
+   "first_seen": "2026-11-29T10:51:53+00:00",
+   "last_seen": "2026-11-29T10:51:53+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.a08a86c4f5721f42daa49b56cc9efc05b21e53a6.001.1"
    ],
    "seeded": false
   },
@@ -161,31 +152,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-11-29T02:27:26+00:00",
+ "updated": "2026-11-29T10:51:53+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-11-29T02:27:26+00:00"
+   "last_seen": "2026-11-29T10:51:53+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 1,
    "high": false,
-   "last_seen": "2026-11-29T02:27:26+00:00"
+   "last_seen": "2026-11-29T10:51:53+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-11-29T02:27:26+00:00"
+   "last_seen": "2026-11-29T10:51:53+00:00"
   },
   "pacific": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-11-29T02:27:26+00:00"
+   "last_seen": "2026-11-29T10:51:53+00:00"
   }
  }
 }
