@@ -30,21 +30,14 @@
    "refs": [],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.3ae582945f1f2353264491f3bf2a438bac9f9854.001.1": {
-   "event": "Coastal Flood Warning",
-   "first_seen": "2026-11-23T13:07:37+00:00",
-   "last_seen": "2026-11-23T13:07:37+00:00",
+  "urn:oid:2.49.0.1.840.0.3834b4f4edbe8398eb98b70ec40a43fd41574123.003.1": {
+   "event": "Wind Advisory",
+   "first_seen": "2026-11-30T23:10:57+00:00",
+   "last_seen": "2026-11-30T23:10:57+00:00",
    "refs": [
-    "urn:oid:2.49.0.1.840.0.b3538a28f85029b5fd2779e2438e1c38deba11a3.001.2"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.3ae582945f1f2353264491f3bf2a438bac9f9854.001.2": {
-   "event": "Coastal Flood Advisory",
-   "first_seen": "2026-11-23T13:07:37+00:00",
-   "last_seen": "2026-11-23T13:07:37+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.b3538a28f85029b5fd2779e2438e1c38deba11a3.001.3"
+    "urn:oid:2.49.0.1.840.0.d3facf0c28423d5a08046931f14cb3041a341cca.001.2",
+    "urn:oid:2.49.0.1.840.0.d3facf0c28423d5a08046931f14cb3041a341cca.003.1",
+    "urn:oid:2.49.0.1.840.0.20c4d3daa1e8e2f8a222ebadbe2c608563576956.004.1"
    ],
    "seeded": false
   },
@@ -126,7 +119,7 @@
   "urn:oid:2.49.0.1.840.0.ef3db51bc3fef11cc99cb76c8887caa5cb11b2f6.002.1": {
    "event": "High Wind Watch",
    "first_seen": "2026-11-30T01:14:27+00:00",
-   "last_seen": "2026-11-30T09:56:44+00:00",
+   "last_seen": "2026-11-30T23:10:57+00:00",
    "refs": [],
    "seeded": false
   },
@@ -167,7 +160,7 @@
  "quake": {
   "us6000uee5": {
    "first_seen": "2026-11-30T09:56:44+00:00",
-   "last_seen": "2026-11-30T09:56:44+00:00",
+   "last_seen": "2026-11-30T23:10:57+00:00",
    "mag": 7.4,
    "seeded": false
   }
@@ -182,25 +175,25 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-11-30T09:56:44+00:00",
+ "updated": "2026-11-30T23:10:57+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-11-30T09:56:44+00:00"
+   "last_seen": "2026-11-30T23:10:57+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 15,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-11-30T09:56:44+00:00"
+   "last_seen": "2026-11-30T23:10:57+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-11-30T09:56:44+00:00"
+   "last_seen": "2026-11-30T23:10:57+00:00"
   },
   "pacific": {
    "alerted": false,
