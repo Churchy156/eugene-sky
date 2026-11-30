@@ -32,9 +32,17 @@ USGS_FEED = '2.5_day'                    # USGS summary feed polled (all M2.5+ w
 TSU_WEST_COAST_CATS = ('warning', 'advisory', 'watch')   # NTWC/PTWC messages for the US West Coast
 TSU_PACIFIC_CATS = ('warning', 'threat')                 # PTWC Pacific-wide tsunami warning / threat messages
 TSU_MAX_AGE_H = 24
-PWR_NEW_OUTAGE = 50                      # a new outage of 50+ customers
-PWR_UTIL_TOTAL = 200                     # total out at one utility jumps above 200
-PWR_UTIL_CLEAR = 100                     # ...and counts as cleared once back under 100 (hysteresis, avoids flapping)
+# Power limits per utility (key as in UTIL_NAME):
+#   new   = alert on a single NEW outage of this many customers or more (None = no per-outage alerts)
+#   total = alert when that utility's total customers out reaches this many or more
+#   clear = "mostly back" follow-up once the total drops below this
+#   grow  = follow-up when the total reaches this multiple of the last alerted total (None = no growth follow-ups)
+PWR_LIMITS = {
+    'eweb':    dict(new=50,   total=201, clear=100, grow=None),   # 50+ outage, or total over 200; clear under 100
+    'epud':    dict(new=50,   total=201, clear=100, grow=None),
+    'pacific': dict(new=50,   total=201, clear=100, grow=None),
+    'blachly': dict(new=None, total=25,  clear=25,  grow=2.0),    # ~3,700 customers: total-only, 25+ out; update when it doubles
+}
 PWR_NEAR_MI = 45                         # Pacific Power outages within 45 mi of Eugene
 NWS_SAME = '041039'                      # Lane County FIPS (NWS SAME code)
 NWS_ZONES = 'ORZ118,ORC039'              # as used in daily_report.py alerts()
@@ -260,17 +268,17 @@ def detect(D, S, seed=False):
     P = D.get('power') or {}
     for u, items in P.items():
         if items is None: continue                       # feed failed: leave state alone
-        seed = sd('power:' + u)
+        seed = sd('power:' + u); LIM = PWR_LIMITS[u]
         cur = {i['id']: i for i in items}
         for i in items:
             old = S['outage'].get(i['id'])
-            if old is None and i['cust'] < PWR_NEW_OUTAGE: continue   # small outages aren't tracked (keeps state stable)
+            if old is None and (LIM['new'] is None or i['cust'] < LIM['new']): continue   # small (or total-only utility) outages aren't tracked
             if old is None:
                 S['outage'][i['id']] = old = dict(util=u, cust=i['cust'], peak=i['cust'], first_seen=now, last_seen=now,
-                                                  alerted=False, seeded_big=seed and i['cust'] >= PWR_NEW_OUTAGE, where=i['where'])
+                                                  alerted=False, seeded_big=seed and i['cust'] >= LIM['new'], where=i['where'])
             else:
                 old.update(last_seen=now, cust=i['cust'], peak=max(old.get('peak', 0), i['cust']), where=i['where'] or old.get('where'))
-            if not seed and i['cust'] >= PWR_NEW_OUTAGE and not old['alerted'] and not old.get('seeded_big'):
+            if not seed and LIM['new'] is not None and i['cust'] >= LIM['new'] and not old['alerted'] and not old.get('seeded_big'):
                 old['alerted'] = True; new.append(dict(kind='outage', util=u, **i))
         for k, old in list(S['outage'].items()):         # cleared outages
             if old.get('util') != u or k in cur: continue
@@ -279,12 +287,15 @@ def detect(D, S, seed=False):
             del S['outage'][k]
         tot = sum(i['cust'] for i in items); us = S['util'].setdefault(u, dict(high=False, alerted=False))
         us['cust'] = tot; us['last_seen'] = now
-        if not us['high'] and tot > PWR_UTIL_TOTAL:
-            us['high'] = True; us['alerted'] = not seed
+        if not us['high'] and tot >= LIM['total']:
+            us['high'] = True; us['alerted'] = not seed; us['alerted_cust'] = tot
             if not seed: new.append(dict(kind='util_high', util=u, cust=tot, n=len(items)))
-        elif us['high'] and tot < PWR_UTIL_CLEAR:
+        elif us['high'] and tot < LIM['clear']:
             if us.get('alerted') and not seed: new.append(dict(kind='util_clear', util=u, cust=tot))
-            us['high'] = False; us['alerted'] = False
+            us['high'] = False; us['alerted'] = False; us.pop('alerted_cust', None)
+        elif us['high'] and LIM['grow'] and tot >= LIM['grow'] * (us.get('alerted_cust') or tot + 1):
+            if us.get('alerted') and not seed: new.append(dict(kind='util_high', util=u, cust=tot, n=len(items), grew_from=us['alerted_cust']))
+            us['alerted_cust'] = tot
     if not all_seed: new += detect_drives(D.get('trips') or [], S, now)
     return new
 
@@ -423,9 +434,14 @@ def body_lines(items):
             if i['kind'] == 'outage':
                 L.append(f"- **{n}: new outage, {i['cust']:,} customers out**" + (f" {i['where']}" if i['where'] else '') +
                          (f". Cause: {i['cause'].lower()}" if i.get('cause') else '') + (f". Expected back {i['etr']}" if i.get('etr') else '') + f". Map: {link}")
-            elif i['kind'] == 'util_high': L.append(f"- **{n}: {i['cust']:,} customers out in total** across {i['n']} outage{'s' if i['n'] != 1 else ''} (over {PWR_UTIL_TOTAL}). Map: {link}")
+            elif i['kind'] == 'util_high':
+                lim = PWR_LIMITS[i['util']]['total']; why = f"up from {i['grew_from']:,}" if i.get('grew_from') else f"{lim:,}+ alert level" if lim < 200 else f"over {lim - 1:,}"
+                L.append(f"- **{n}: {i['cust']:,} customers out in total** ({why}), across {i['n']} separate outage{'s' if i['n'] != 1 else ''}. Map: {link}")
             elif i['kind'] == 'restored': L.append(f"- Restored: the {n} outage" + (f" {i['where']}" if i.get('where') else '') + f" (peak {i.get('peak') or 0:,} customers) is off the outage map.")
-            elif i['kind'] == 'util_clear': L.append(f"- {n} is mostly back: {i['cust']:,} customers still out (under {PWR_UTIL_CLEAR}).")
+            elif i['kind'] == 'util_clear':
+                lm = PWR_LIMITS[i['util']]
+                if lm['clear'] >= lm['total']: L.append(f"- Restored: {n} is back under {lm['clear']:,} customers out ({i['cust']:,} still out).")
+                else: L.append(f"- {n} is mostly back: {i['cust']:,} customers still out (under {lm['clear']:,}).")
         L.append('')
     for i in by('drive_issue', 'drive'): L += drive_lines(i)
     if by('drive_issue', 'drive'):
