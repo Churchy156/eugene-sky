@@ -5439,7 +5439,6 @@ date,sport,level,host,team,opponent,venue,city,state,lat,lon,dist_mi,kickoff_loc
 2026-05-20,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,819419
 2026-05-21,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,819416
 2026-05-22,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,819423
-2026-05-22,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,,1,,MLB StatsAPI,864127
 2026-05-23,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,819418
 2026-05-24,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,13:05,0,,MLB StatsAPI,819420
 2026-06-09,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,819413
@@ -5516,7 +5515,7 @@ date,sport,level,host,team,opponent,venue,city,state,lat,lon,dist_mi,kickoff_loc
 2026-11-28,football,NCAA D1,UO,UO,Washington Huskies,Autzen Stadium,Eugene,OR,44.0582,-123.0685,1.2,16:30,0,58727.0,ESPN team schedule,
 2026-11-29,mens_basketball,NCAA D1,OSU,OSU,Milwaukee Panthers,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,11:30,0,2824.0,ESPN team schedule,
 2026-11-30,womens_basketball,NCAA D1,OSU,OSU,Southern Jaguars,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,18:00,0,2737.0,ESPN team schedule,
-2026-12-02,womens_basketball,NCAA D1,UO,UO,Southern Jaguars,Matthew Knight Arena,Eugene,OR,44.0451,-123.0662,1.2,19:00,0,,ESPN team schedule,
+2026-12-02,womens_basketball,NCAA D1,UO,UO,Southern Jaguars,Matthew Knight Arena,Eugene,OR,44.0451,-123.0662,1.2,19:00,0,3939.0,ESPN team schedule,
 2026-12-05,mens_basketball,NCAA D1,OSU,OSU,Southern Miss Golden Eagles,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,17:30,0,,ESPN team schedule,
 2026-12-05,mens_basketball,NCAA D1,UO,UO,USC Trojans,Matthew Knight Arena,Eugene,OR,44.0451,-123.0662,1.2,13:00,0,,ESPN team schedule,
 2026-12-05,womens_basketball,NCAA D1,OSU,OSU,BYU Cougars,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,13:30,0,,ESPN team schedule,
