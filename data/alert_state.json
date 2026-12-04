@@ -2,10 +2,10 @@
  "created": "2026-10-28T15:25:40+00:00",
  "drive": {},
  "nws": {
-  "urn:oid:2.49.0.1.840.0.275be10ce47ea2d262918c399c31cfd17fca05eb.002.1": {
-   "event": "Coastal Flood Warning",
-   "first_seen": "2026-11-24T00:48:13+00:00",
-   "last_seen": "2026-11-26T23:10:48+00:00",
+  "urn:oid:2.49.0.1.840.0.0af2ef431cacc9c89b7ff7de5468cad4bd2d16e2.001.1": {
+   "event": "Beach Hazards Statement",
+   "first_seen": "2026-12-04T08:08:12+00:00",
+   "last_seen": "2026-12-04T08:08:12+00:00",
    "refs": [],
    "seeded": false
   },
@@ -17,15 +17,6 @@
     "urn:oid:2.49.0.1.840.0.d3facf0c28423d5a08046931f14cb3041a341cca.001.2",
     "urn:oid:2.49.0.1.840.0.d3facf0c28423d5a08046931f14cb3041a341cca.003.1",
     "urn:oid:2.49.0.1.840.0.20c4d3daa1e8e2f8a222ebadbe2c608563576956.004.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.4d3ce28d3a0e9e85b999569f6ef2da3e145507dd.004.1": {
-   "event": "Coastal Flood Advisory",
-   "first_seen": "2026-11-26T14:24:19+00:00",
-   "last_seen": "2026-11-26T14:24:19+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.f02eefe7b8673cdb38091b4d890a76a8e6a658b7.002.1"
    ],
    "seeded": false
   },
@@ -47,24 +38,17 @@
    ],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.9c0462cfc0443ca07039faf4a49b54458cd3c80c.002.1": {
-   "event": "High Wind Warning",
-   "first_seen": "2026-11-25T22:46:38+00:00",
-   "last_seen": "2026-11-26T14:24:19+00:00",
-   "refs": [],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.9c0462cfc0443ca07039faf4a49b54458cd3c80c.003.1": {
-   "event": "Wind Advisory",
-   "first_seen": "2026-11-25T22:46:38+00:00",
-   "last_seen": "2026-11-26T14:24:19+00:00",
-   "refs": [],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.a08a86c4f5721f42daa49b56cc9efc05b21e53a6.001.1": {
    "event": "High Wind Watch",
    "first_seen": "2026-11-29T02:27:26+00:00",
    "last_seen": "2026-11-29T02:27:26+00:00",
+   "refs": [],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.b07cdd979f3802210f2de804eca4a48a9bf02295.001.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-04T08:08:12+00:00",
+   "last_seen": "2026-12-04T08:08:12+00:00",
    "refs": [],
    "seeded": false
   },
@@ -106,18 +90,20 @@
    "last_seen": "2026-11-30T01:14:27+00:00",
    "refs": [],
    "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.f62805b7ea67b22bc8e0ddcc38758e35389399ac.004.1": {
-   "event": "Coastal Flood Advisory",
-   "first_seen": "2026-11-26T23:10:48+00:00",
-   "last_seen": "2026-11-26T23:10:48+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.4d3ce28d3a0e9e85b999569f6ef2da3e145507dd.004.1"
-   ],
-   "seeded": false
   }
  },
- "outage": {},
+ "outage": {
+  "pac:44.593,-123.252|11:12 PM on 12/03": {
+   "alerted": true,
+   "cust": 376,
+   "first_seen": "2026-12-04T08:08:12+00:00",
+   "last_seen": "2026-12-04T08:08:12+00:00",
+   "peak": 376,
+   "seeded_big": false,
+   "util": "pacific",
+   "where": "near Corvallis (ZIP 97330), 38 mi from Eugene"
+  }
+ },
  "quake": {
   "us6000uee5": {
    "first_seen": "2026-11-30T09:56:44+00:00",
@@ -136,31 +122,32 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-03T12:33:11+00:00",
+ "updated": "2026-12-04T08:08:12+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-03T12:33:11+00:00"
+   "last_seen": "2026-12-04T08:08:12+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 1,
    "high": false,
-   "last_seen": "2026-12-03T12:33:11+00:00"
+   "last_seen": "2026-12-04T08:08:12+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-03T12:33:11+00:00"
+   "last_seen": "2026-12-04T08:08:12+00:00"
   },
   "pacific": {
-   "alerted": false,
-   "cust": 0,
-   "high": false,
-   "last_seen": "2026-12-03T12:33:11+00:00"
+   "alerted": true,
+   "alerted_cust": 380,
+   "cust": 380,
+   "high": true,
+   "last_seen": "2026-12-04T08:08:12+00:00"
   }
  }
 }
