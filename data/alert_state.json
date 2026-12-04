@@ -38,6 +38,15 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.6d6b91c4ab8353c0a6168e369d44e2dcd0d44dfa.001.1": {
+   "event": "Beach Hazards Statement",
+   "first_seen": "2026-12-04T16:56:47+00:00",
+   "last_seen": "2026-12-04T16:56:47+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.0af2ef431cacc9c89b7ff7de5468cad4bd2d16e2.001.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.a08a86c4f5721f42daa49b56cc9efc05b21e53a6.001.1": {
    "event": "High Wind Watch",
    "first_seen": "2026-11-29T02:27:26+00:00",
@@ -92,18 +101,7 @@
    "seeded": false
   }
  },
- "outage": {
-  "pac:44.593,-123.252|11:12 PM on 12/03": {
-   "alerted": true,
-   "cust": 376,
-   "first_seen": "2026-12-04T08:08:12+00:00",
-   "last_seen": "2026-12-04T08:08:12+00:00",
-   "peak": 376,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Corvallis (ZIP 97330), 38 mi from Eugene"
-  }
- },
+ "outage": {},
  "quake": {
   "us6000uee5": {
    "first_seen": "2026-11-30T09:56:44+00:00",
@@ -122,32 +120,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-04T08:08:12+00:00",
+ "updated": "2026-12-04T16:56:47+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-04T08:08:12+00:00"
+   "last_seen": "2026-12-04T16:56:47+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 1,
+   "cust": 2,
    "high": false,
-   "last_seen": "2026-12-04T08:08:12+00:00"
+   "last_seen": "2026-12-04T16:56:47+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-04T08:08:12+00:00"
+   "last_seen": "2026-12-04T16:56:47+00:00"
   },
   "pacific": {
-   "alerted": true,
-   "alerted_cust": 380,
-   "cust": 380,
-   "high": true,
-   "last_seen": "2026-12-04T08:08:12+00:00"
+   "alerted": false,
+   "cust": 35,
+   "high": false,
+   "last_seen": "2026-12-04T16:56:47+00:00"
   }
  }
 }
