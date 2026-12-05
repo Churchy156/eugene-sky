@@ -88,6 +88,15 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.d3a2c0131bc074e23cf2509501a8b3def34ccb18.001.1": {
+   "event": "Beach Hazards Statement",
+   "first_seen": "2026-12-05T13:51:17+00:00",
+   "last_seen": "2026-12-05T13:51:17+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.d1f26c2836f8de604283f1855e0d666249b98e64.001.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.ef3db51bc3fef11cc99cb76c8887caa5cb11b2f6.002.1": {
    "event": "High Wind Watch",
    "first_seen": "2026-11-30T01:14:27+00:00",
@@ -129,31 +138,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-04T23:40:00+00:00",
+ "updated": "2026-12-05T13:51:17+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-04T23:40:00+00:00"
+   "last_seen": "2026-12-05T13:51:17+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 2,
    "high": false,
-   "last_seen": "2026-12-04T23:40:00+00:00"
+   "last_seen": "2026-12-05T13:51:17+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-04T23:40:00+00:00"
+   "last_seen": "2026-12-05T13:51:17+00:00"
   },
   "pacific": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-04T23:40:00+00:00"
+   "last_seen": "2026-12-05T13:51:17+00:00"
   }
  }
 }
