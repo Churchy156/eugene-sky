@@ -20,21 +20,21 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.432635747b99281c60c9029913339988174383cf.001.1": {
+   "event": "Beach Hazards Statement",
+   "first_seen": "2026-12-06T10:58:56+00:00",
+   "last_seen": "2026-12-06T10:58:56+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.5e30e3748cfb1c9817dc044a452d594ed8c7ae79.001.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.5e30e3748cfb1c9817dc044a452d594ed8c7ae79.001.1": {
    "event": "Beach Hazards Statement",
    "first_seen": "2026-12-05T21:43:05+00:00",
    "last_seen": "2026-12-05T21:43:05+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.d3a2c0131bc074e23cf2509501a8b3def34ccb18.001.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.63923a561432d639c2fe526964b0f02a265d8b50.001.1": {
-   "event": "High Wind Watch",
-   "first_seen": "2026-11-29T10:51:53+00:00",
-   "last_seen": "2026-11-29T10:51:53+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.a08a86c4f5721f42daa49b56cc9efc05b21e53a6.001.1"
    ],
    "seeded": false
   },
@@ -54,13 +54,6 @@
    "refs": [
     "urn:oid:2.49.0.1.840.0.0af2ef431cacc9c89b7ff7de5468cad4bd2d16e2.001.1"
    ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.a08a86c4f5721f42daa49b56cc9efc05b21e53a6.001.1": {
-   "event": "High Wind Watch",
-   "first_seen": "2026-11-29T02:27:26+00:00",
-   "last_seen": "2026-11-29T02:27:26+00:00",
-   "refs": [],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.b07cdd979f3802210f2de804eca4a48a9bf02295.001.1": {
@@ -147,31 +140,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-05T21:43:05+00:00",
+ "updated": "2026-12-06T10:58:56+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-05T21:43:05+00:00"
+   "last_seen": "2026-12-06T10:58:56+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 2,
+   "cust": 3,
    "high": false,
-   "last_seen": "2026-12-05T21:43:05+00:00"
+   "last_seen": "2026-12-06T10:58:56+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 1,
    "high": false,
-   "last_seen": "2026-12-05T21:43:05+00:00"
+   "last_seen": "2026-12-06T10:58:56+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 0,
+   "cust": 10,
    "high": false,
-   "last_seen": "2026-12-05T21:43:05+00:00"
+   "last_seen": "2026-12-06T10:58:56+00:00"
   }
  }
 }
