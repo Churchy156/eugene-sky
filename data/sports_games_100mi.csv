@@ -5516,7 +5516,7 @@ date,sport,level,host,team,opponent,venue,city,state,lat,lon,dist_mi,kickoff_loc
 2026-11-29,mens_basketball,NCAA D1,OSU,OSU,Milwaukee Panthers,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,11:30,0,2824.0,ESPN team schedule,
 2026-11-30,womens_basketball,NCAA D1,OSU,OSU,Southern Jaguars,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,18:00,0,2737.0,ESPN team schedule,
 2026-12-02,womens_basketball,NCAA D1,UO,UO,Southern Jaguars,Matthew Knight Arena,Eugene,OR,44.0451,-123.0662,1.2,19:00,0,3939.0,ESPN team schedule,
-2026-12-05,mens_basketball,NCAA D1,OSU,OSU,Southern Miss Golden Eagles,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,17:30,0,,ESPN team schedule,
+2026-12-05,mens_basketball,NCAA D1,OSU,OSU,Southern Miss Golden Eagles,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,17:30,0,3520.0,ESPN team schedule,
 2026-12-05,mens_basketball,NCAA D1,UO,UO,USC Trojans,Matthew Knight Arena,Eugene,OR,44.0451,-123.0662,1.2,13:00,0,4886.0,ESPN team schedule,
 2026-12-05,womens_basketball,NCAA D1,OSU,OSU,BYU Cougars,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,13:30,0,3231.0,ESPN team schedule,
 2026-12-06,womens_basketball,NCAA D1,UO,UO,UCLA Bruins,Matthew Knight Arena,Eugene,OR,44.0451,-123.0662,1.2,15:00,0,,ESPN team schedule,
