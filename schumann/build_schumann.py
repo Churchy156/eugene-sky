@@ -12,7 +12,7 @@ Outputs (repo):
 All SR values are ESTIMATES digitized from published images.
 """
 import os, glob, numpy as np, pandas as pd, ephem
-RAW = os.environ.get('SR_RAW', '/workspace/sr_raw')
+RAW = os.environ.get('SR_RAW', os.path.expanduser('~/eugene-env/sr_raw'))
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(REPO, 'data')
 

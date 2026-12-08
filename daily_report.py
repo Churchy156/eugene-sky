@@ -233,7 +233,7 @@ def school_lines(days=7):
     """No-school / early-release days (9 local districts) and notable HS home football+basketball games, today..today+days."""
     import io
     def rd(name):
-        for p in (os.path.join(HERE,'data',name), os.path.join('/workspace/eugene-sky/data',name)):
+        for p in (os.path.join(HERE,'data',name), os.path.join(os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky')),'data',name)):
             if os.path.exists(p): return pd.read_csv(p, dtype=str)
         return pd.read_csv(io.StringIO(get(f'https://raw.githubusercontent.com/Churchy156/eugene-sky/main/data/{name}').text), dtype=str)
     NM={'4j':'4J','bethel':'Bethel','springfield':'Springfield','junction_city':'Junction City','monroe':'Monroe','harrisburg':'Harrisburg','creswell':'Creswell','pleasant_hill':'Pleasant Hill','south_lane':'South Lane (Cottage Grove)'}
@@ -328,7 +328,7 @@ def crash():
     return [f"- Expected reported crashes (6-county ODOT-style count): ~{e:.0f} vs ~{n:.0f} on a dry day with the same weekday/season → **{lvl}** ({rel:+.0%}).",
             '- Drivers: rain amount (+21% per inch), freezing low (+8%), winter-storm alerts (+16%), holidays (−23%). Model is rough (held-out r≈0.52); treat as a nudge, not a prediction.']
 def power():  # Steven's utilities: EWEB, Emerald PUD, Blachly-Lane, Pacific Power + nearby BPA lines (zip_tools/power_feeds.py)
-    for p in (os.path.join(HERE,'zip_tools'),'/workspace/eugene-sky/zip_tools'):
+    for p in (os.path.join(HERE,'zip_tools'),os.path.join(os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky')),'zip_tools')):
         if os.path.exists(os.path.join(p,'power_feeds.py')):
             if p not in sys.path: sys.path.insert(0,p)
             break
@@ -336,7 +336,7 @@ def power():  # Steven's utilities: EWEB, Emerald PUD, Blachly-Lane, Pacific Pow
     return power_feeds.report_lines()
 
 def _zip_tools():
-    for p in (os.path.join(HERE,'zip_tools'),'/workspace/eugene-sky/zip_tools'):
+    for p in (os.path.join(HERE,'zip_tools'),os.path.join(os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky')),'zip_tools')):
         if os.path.exists(os.path.join(p,'eq_map.py')):
             if p not in sys.path: sys.path.insert(0,p)
             return
@@ -345,7 +345,7 @@ def earthquakes():  # USGS near-Eugene + worldwide; renders reports/eq_map_DATE.
     return eq_map.report_lines(day.date(), os.path.join(HERE,'reports'))
 
 def ring_of_fire():  # GeoNet + Pacific Ring of Fire (shared code in eugene-sky/zip_tools/ringfire_core.py)
-    for p in (os.path.join(HERE,'zip_tools'),'/workspace/eugene-sky/zip_tools'):
+    for p in (os.path.join(HERE,'zip_tools'),os.path.join(os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky')),'zip_tools')):
         if os.path.exists(os.path.join(p,'ringfire_core.py')):
             if p not in sys.path: sys.path.insert(0,p)
             break

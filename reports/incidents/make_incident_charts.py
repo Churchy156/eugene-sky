@@ -1,11 +1,11 @@
 """Chart-only rebuild of the incident / sports / Ring of Fire PNGs from the saved result CSVs, with plain-English labels.
-No regressions are re-run. Usage: python make_incident_charts.py [results_dir]  (default /workspace/eugene-env/incidents)
+No regressions are re-run. Usage: python make_incident_charts.py [results_dir]  (default ~/eugene-env/incidents)
 Writes PNGs to the results dir and to this folder (reports/incidents/)."""
 import os, sys, shutil, numpy as np, pandas as pd
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(HERE, '..', '..'), '/workspace/eugene-sky']
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(HERE, '..', '..'), os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky'))]
 from labels import label, wrap, caption
-SRC = sys.argv[1] if len(sys.argv) > 1 else '/workspace/eugene-env/incidents'
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')), 'incidents')
 rd = lambda f: pd.read_csv(os.path.join(SRC, f))
 out = []
 def save(fig, name, dpi):

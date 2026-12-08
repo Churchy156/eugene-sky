@@ -11,7 +11,7 @@ import ringfire_core as rc
 PT = ZoneInfo('America/Los_Angeles'); UTC = dt.timezone.utc
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 DAILY = os.path.join(ROOT, 'data', 'ringfire_daily.json'); ZD = os.path.join(ROOT, 'zip_src', 'data')
-RAW = os.environ.get('RINGFIRE_RAW') or ('/workspace/eugene-env/raw/ringfire' if os.path.isdir('/workspace/eugene-env') else os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'raw', 'ringfire'))
+RAW = os.environ.get('RINGFIRE_RAW') or (os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')), 'raw', 'ringfire') if os.path.isdir(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env'))) else os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'raw', 'ringfire'))
 NZ_BOX = (-49.0, -32.0, 164.0, 180.0)   # NZ mainland + near offshore (excludes Kermadecs north of 32S)
 COLS = ['nz_eq_M4plus', 'nz_eq_M5plus', 'nz_eq_maxmag', 'rof_eq_M5plus', 'rof_eq_M6plus', 'rof_eq_M7plus', 'rof_eq_maxmag',
         'volc_erupting_global', 'volc_erupting_rof', 'volc_new_eruptions_rof', 'tsunami_events_global', 'tsunami_events_rof',

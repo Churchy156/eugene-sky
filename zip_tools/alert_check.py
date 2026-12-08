@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Near-real-time alert detector for Steven (Eugene, OR). Run every 30 min by the "Eugene urgent alerts" routine.
 
-  python3 /workspace/eugene-sky/zip_tools/alert_check.py            # normal check
+  python3 ~/eugene-sky/zip_tools/alert_check.py            # normal check
   python3 .../alert_check.py --seed     # (re)seed state with everything currently active, no alert
   python3 .../alert_check.py --test     # write a sample alert from fake events (state untouched, nothing sent)
   python3 .../alert_check.py --dry-run  # normal check but don't save state
 
 stdout is exactly one line:  NONE   or   ALERT <md path> <html path> <attachment filename or ->
-Everything else (feed failures, counts) goes to /workspace/eugene-env/data/alert_check.log.
+Everything else (feed failures, counts) goes to ~/eugene-env/data/alert_check.log.
 A fetch failure never alerts and never clears state (so it can't fake a "restored" note).
 First run (no state file) seeds silently.
 
@@ -53,11 +53,11 @@ DRIVE_LEAVE_H = 3                        # "Leave by" email this many hours befo
 DRIVE_PREVIEW_HOUR = 19                  # ...plus a 7 PM heads-up the evening before when you'd leave before 11 AM
 DRIVE_CHANGE_MIN = 15                    # re-send if the suggested leave time later moves by this much
 DRIVE_MAX = 3                            # at most this many trips checked per run
-# Paths default to the box; GitHub Actions (.github/workflows/alerts.yml) overrides them with env vars.
-STATE = os.environ.get('ALERT_STATE', '/workspace/eugene-env/data/alert_state.json')
-LOG = os.environ.get('ALERT_LOG', '/workspace/eugene-env/data/alert_check.log')
-REPORTS = os.environ.get('ALERT_REPORTS', '/workspace/eugene-env/reports')
-ATTACH = os.environ.get('ALERT_ATTACH', '/home/box/agent-data/agents/15f61d5b-1432-45e0-800f-fc00e7b4ab04/attachments')
+# Paths default to ~/eugene-env on the VM seat; GitHub Actions (.github/workflows/alerts.yml) overrides them with env vars.
+STATE = os.environ.get('ALERT_STATE', os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'data','alert_state.json'))
+LOG = os.environ.get('ALERT_LOG', os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'data','alert_check.log'))
+REPORTS = os.environ.get('ALERT_REPORTS', os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'reports'))
+ATTACH = os.environ.get('ALERT_ATTACH', os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'attachments'))
 DIRTY_FILE = os.environ.get('ALERT_DIRTY_FILE')   # if set, gets '1' when the state changed in a way worth committing, else '0'
 STATE_REFRESH_H = 12                     # Actions: re-commit unchanged state at most this often so last_seen/expiry stays honest
 OR_COAST = [(46.25, -123.98), (45.9, -123.96), (45.5, -123.95), (45.0, -124.0), (44.6, -124.07), (44.0, -124.13),

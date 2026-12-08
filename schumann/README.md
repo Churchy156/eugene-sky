@@ -5,8 +5,8 @@
 ## Pipeline
 | step | script | output |
 |---|---|---|
-| Vernadsky (Antarctica, Zenodo daily NS/EW f1 line charts + spectrograms), SOUSY (Svalbard) | `digitize_vernadsky.py <zipdir> <out> ver|sou` | /workspace/sr_raw/vern_hourly.csv, sou_hourly.csv (box only) |
-| Tomsk (sosrff.tsu.ru → sos70.ru F/A/Q charts, Internet Archive snapshots 2011–2026 + live) | `digitize_tomsk.py OUT IMG...` (tesseract OCR of axis labels and dates) | /workspace/sr_raw/tomsk_hourly_raw.csv |
+| Vernadsky (Antarctica, Zenodo daily NS/EW f1 line charts + spectrograms), SOUSY (Svalbard) | `digitize_vernadsky.py <zipdir> <out> ver|sou` | ~/eugene-env/sr_raw/vern_hourly.csv, sou_hourly.csv (box only) |
+| Tomsk (sosrff.tsu.ru → sos70.ru F/A/Q charts, Internet Archive snapshots 2011–2026 + live) | `digitize_tomsk.py OUT IMG...` (tesseract OCR of axis labels and dates) | ~/eugene-env/sr_raw/tomsk_hourly_raw.csv |
 | QA, merge with OMNI2 hourly, Eugene env daily, ephem moon distance | `build_schumann.py` | data/schumann_{vernadsky,sousy,tomsk}_hourly.csv.gz, schumann_hourly_drivers.csv.gz, schumann_daily.csv.gz |
 | Correlations (daily FE-OLS + HAC + BH; monthly long-term; hourly anomalies; diurnal; superposed epoch) | `analyze_schumann.py` | reports/schumann/schumann_correlations.csv, _diurnal.csv, _epoch.csv |
 | Forecast 1–27 d (ridge / gradient boosting vs persistence, 7-day mean, DOY climatology, damped anomaly). Train ≤2014, validate 2015, test 2016–2020 | `forecast_schumann.py`, `forecast_significance.py` | reports/schumann/schumann_forecast_*.csv |

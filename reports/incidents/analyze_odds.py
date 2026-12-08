@@ -10,7 +10,7 @@ from statsmodels.stats.multitest import multipletests
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 warnings.filterwarnings('ignore')
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
-REPO = '/workspace/eugene-sky'; sys.path.insert(0, REPO)
+REPO = os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky')); sys.path.insert(0, REPO)
 from labels import label, wrap, caption
 e = pd.read_csv('../eugene_env_daily_1950_present.csv', parse_dates=['date'], usecols=['date','prcp_in','tmin_F','tmax_F','pressure_msl_hPa_era5']).set_index('date')
 Y = pd.read_csv('incidents_daily_counts.csv', parse_dates=['date']).set_index('date')

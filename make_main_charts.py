@@ -1,11 +1,11 @@
 """Chart-only redraw of chart1-3 (main 1950-present study) with plain-English labels. Reads the saved outputs
 (eugene_env_daily_1950_present.csv, correlations.csv, summary_stats.json) READ-ONLY; does not re-run analyze.py.
-Usage: python make_main_charts.py [dir]  (default /workspace/eugene-env)"""
+Usage: python make_main_charts.py [dir]  (default ~/eugene-env)"""
 import os, sys, json, pandas as pd
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), '/workspace/eugene-sky']
+sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky'))]
 from labels import label, caption
-W = sys.argv[1] if len(sys.argv) > 1 else '/workspace/eugene-env'
+W = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env'))
 j = lambda f: os.path.join(W, f)
 _h = pd.read_csv(j('eugene_env_daily_1950_present.csv'), nrows=0).columns
 df = pd.read_csv(j('eugene_env_daily_1950_present.csv'), index_col=0, parse_dates=True, usecols=[_h[0], 'tmax_F', 'tmin_F', 'sunspot_n', 'Ap'])

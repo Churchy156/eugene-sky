@@ -2,7 +2,7 @@
 Keys stay server-side (TRIPCHECK_KEY env). Output: <out>/traffic/<ST>.json + coverage.json"""
 import json, os, sys, re, gzip, urllib.request, datetime as dt, concurrent.futures as cf
 OUT = (sys.argv[1] if len(sys.argv) > 1 else 'site/zip/data') + '/traffic'; os.makedirs(OUT, exist_ok=True)
-K = os.environ.get('TRIPCHECK_KEY') or (open('/workspace/eugene-env/.tripcheck_key').read().strip() if os.path.exists('/workspace/eugene-env/.tripcheck_key') else '')
+K = os.environ.get('TRIPCHECK_KEY') or (open(os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'.tripcheck_key')).read().strip() if os.path.exists(os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'.tripcheck_key')) else '')
 ST = dict(alabama='AL',alaska='AK',arizona='AZ',arkansas='AR',california='CA',colorado='CO',connecticut='CT',delaware='DE',florida='FL',georgia='GA',hawaii='HI',idaho='ID',illinois='IL',indiana='IN',iowa='IA',kansas='KS',kentucky='KY',louisiana='LA',maine='ME',maryland='MD',massachusetts='MA',michigan='MI',minnesota='MN',mississippi='MS',missouri='MO',montana='MT',nebraska='NE',nevada='NV',ohio='OH',oklahoma='OK',oregon='OR',pennsylvania='PA',tennessee='TN',texas='TX',utah='UT',vermont='VT',virginia='VA',washington='WA',wisconsin='WI',wyoming='WY',**{'new hampshire':'NH','new jersey':'NJ','new mexico':'NM','new york':'NY','north carolina':'NC','north dakota':'ND','rhode island':'RI','south carolina':'SC','south dakota':'SD','west virginia':'WV'})
 D = {}; COV = {}
 def add(st, kind, row, src):

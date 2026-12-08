@@ -23,7 +23,7 @@ def _mi(a,b):
 _PL=[]
 def _town(lat,lon):
     if not _PL:
-        for p in (os.path.join(os.path.dirname(__file__),'..','data','us_places.tsv'),'/workspace/eugene-sky/data/us_places.tsv'):
+        for p in (os.path.join(os.path.dirname(__file__),'..','data','us_places.tsv'),os.path.join(os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky')),'data','us_places.tsv')):
             if os.path.exists(p):
                 for l in open(p):
                     s=l.rstrip('\n').split('\t')

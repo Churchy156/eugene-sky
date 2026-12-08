@@ -9,7 +9,7 @@ from statsmodels.stats.multitest import multipletests
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 warnings.filterwarnings('ignore')
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
-REPO = '/workspace/eugene-sky'; sys.path.insert(0, REPO)
+REPO = os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky')); sys.path.insert(0, REPO)
 from labels import label, caption
 e = pd.read_csv(os.path.join(REPO, 'data/eugene_env_daily.csv.gz'), parse_dates=['date'], low_memory=False).set_index('date')
 Y = pd.read_csv('incidents_daily_counts.csv', parse_dates=['date']).set_index('date')

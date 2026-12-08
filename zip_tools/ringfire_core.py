@@ -22,7 +22,7 @@ def getj(url, accept=None, t=40, params=None): return json.loads(get(url, accept
 _MASK = None
 def mask_path():
     for p in (os.path.join(HERE, '..', 'zip_src', 'data', 'rof_mask.json'), os.path.join(HERE, 'data', 'geo', 'rof_mask.json'),
-              os.path.join(HERE, 'rof_mask.json'), '/workspace/eugene-env/data/geo/rof_mask.json'):
+              os.path.join(HERE, 'rof_mask.json'), os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')), 'data', 'geo', 'rof_mask.json')):
         if os.path.exists(p): return p
     raise FileNotFoundError('rof_mask.json')
 def in_rof(lat, lon):
@@ -181,7 +181,7 @@ def tsunami_alerts():
 # ---------- GVP volcano coordinates (static, built by build_ringfire.py --static) ----------
 def volcano_coords():
     for p in (os.path.join(HERE, '..', 'zip_src', 'data', 'volcano_coords.json'), os.path.join(HERE, 'data', 'geo', 'volcano_coords.json'),
-              '/workspace/eugene-env/data/geo/volcano_coords.json'):
+              os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')), 'data', 'geo', 'volcano_coords.json')):
         if os.path.exists(p):
             j = json.load(open(p)); return j['by_num'], j['by_name']
     return {}, {}

@@ -14,11 +14,11 @@ PT = ZoneInfo('America/Los_Angeles')
 HERE = os.path.dirname(os.path.abspath(__file__))
 EUG = (44.05, -123.09)
 USGS = 'https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/{}.geojson'
-ATTACH_DIR = os.environ.get('EQMAP_ATTACH_DIR', '/home/box/agent-data/agents/15f61d5b-1432-45e0-800f-fc00e7b4ab04/attachments')
+ATTACH_DIR = os.environ.get('EQMAP_ATTACH_DIR', os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'attachments'))
 PNW_KM = 500
 
 def _data(name):
-    for p in (os.path.join(HERE, '..', 'zip_src', 'data', name), os.path.join(HERE, name), '/workspace/eugene-sky/zip_src/data/' + name):
+    for p in (os.path.join(HERE, '..', 'zip_src', 'data', name), os.path.join(HERE, name), os.path.join(os.path.expanduser(os.environ.get('EUGENE_HOME', '~/eugene-sky')), 'zip_src', 'data', name)):
         if os.path.exists(p): return json.load(open(p))
     raise FileNotFoundError(name)
 

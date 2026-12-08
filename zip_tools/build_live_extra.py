@@ -3,7 +3,7 @@ import os, sys, json, csv, io, re, urllib.request, datetime as dt
 OUT = (sys.argv[1] if len(sys.argv) > 1 else '/tmp/out') + '/live'; os.makedirs(OUT, exist_ok=True)
 now = dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes')
 def get(u, t=60): return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'eugene-sky'}), timeout=t).read().decode('utf-8', 'replace')
-K = os.environ.get('FIRMS_MAP_KEY') or (open('/workspace/eugene-env/.firms_key').read().strip() if os.path.exists('/workspace/eugene-env/.firms_key') else '')
+K = os.environ.get('FIRMS_MAP_KEY') or (open(os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'.firms_key')).read().strip() if os.path.exists(os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'.firms_key')) else '')
 if K:
     pts = []
     for src in ('VIIRS_NOAA20_NRT', 'VIIRS_SNPP_NRT', 'MODIS_NRT'):

@@ -27,7 +27,7 @@ while d <= today:
     d = e2 + dt.timedelta(1)
 ev = sorted({tuple(x) for x in ev})
 neo = []
-k = os.environ.get('NASA_API_KEY') or (open('/workspace/eugene-env/.nasa_key').read().strip() if os.path.exists('/workspace/eugene-env/.nasa_key') else 'DEMO_KEY')
+k = os.environ.get('NASA_API_KEY') or (open(os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'.nasa_key')).read().strip() if os.path.exists(os.path.join(os.path.expanduser(os.environ.get('EUGENE_ENV', '~/eugene-env')),'.nasa_key')) else 'DEMO_KEY')
 n = get(f'https://api.nasa.gov/neo/rest/v1/feed?start_date={today}&end_date={today + dt.timedelta(6)}&api_key={k}')
 for day, L in (n or {}).get('near_earth_objects', {}).items():
     for o in L:
