@@ -48,7 +48,7 @@
   "urn:oid:2.49.0.1.840.0.77035a840ebe4ece6599687f439654f03b3c45e2.001.2": {
    "event": "Winter Storm Warning",
    "first_seen": "2026-12-09T19:04:10+00:00",
-   "last_seen": "2026-12-09T19:04:10+00:00",
+   "last_seen": "2026-12-10T08:14:41+00:00",
    "refs": [],
    "seeded": false
   },
@@ -106,31 +106,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-09T19:04:10+00:00",
+ "updated": "2026-12-10T08:14:41+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-09T19:04:10+00:00"
+   "last_seen": "2026-12-10T08:14:41+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 3,
+   "cust": 1,
    "high": false,
-   "last_seen": "2026-12-09T19:04:10+00:00"
+   "last_seen": "2026-12-10T08:14:41+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 3,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-09T19:04:10+00:00"
+   "last_seen": "2026-12-10T08:14:41+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 48,
+   "cust": 6,
    "high": false,
-   "last_seen": "2026-12-09T19:04:10+00:00"
+   "last_seen": "2026-12-10T08:14:41+00:00"
   }
  }
 }
