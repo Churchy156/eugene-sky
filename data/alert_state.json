@@ -18,21 +18,21 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.499a314607a4827fe15767818b56623672d6214f.001.1": {
+   "event": "Winter Storm Warning",
+   "first_seen": "2026-12-11T01:38:48+00:00",
+   "last_seen": "2026-12-11T01:38:48+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.b8e44e5d92e152634ca56bdf0e84e27bbe940ba2.001.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.5e30e3748cfb1c9817dc044a452d594ed8c7ae79.001.1": {
    "event": "Beach Hazards Statement",
    "first_seen": "2026-12-05T21:43:05+00:00",
    "last_seen": "2026-12-05T21:43:05+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.d3a2c0131bc074e23cf2509501a8b3def34ccb18.001.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.673a6cf1ee653b1224c1fdcb60a9ddd367ca6fba.001.1": {
-   "event": "Winter Weather Advisory",
-   "first_seen": "2026-12-03T12:33:11+00:00",
-   "last_seen": "2026-12-03T12:33:11+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.69bf9161e33239edd385c81262361c33ce085ed8.001.1"
    ],
    "seeded": false
   },
@@ -94,7 +94,18 @@
    "seeded": false
   }
  },
- "outage": {},
+ "outage": {
+  "eweb:INC 16004874": {
+   "alerted": true,
+   "cust": 63,
+   "first_seen": "2026-12-11T01:38:48+00:00",
+   "last_seen": "2026-12-11T01:38:48+00:00",
+   "peak": 63,
+   "seeded_big": false,
+   "util": "eweb",
+   "where": ""
+  }
+ },
  "quake": {},
  "seeded_feeds": [
   "quakes",
@@ -106,31 +117,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-10T08:14:41+00:00",
+ "updated": "2026-12-11T01:38:48+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-10T08:14:41+00:00"
+   "last_seen": "2026-12-11T01:38:48+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 1,
    "high": false,
-   "last_seen": "2026-12-10T08:14:41+00:00"
+   "last_seen": "2026-12-11T01:38:48+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 63,
    "high": false,
-   "last_seen": "2026-12-10T08:14:41+00:00"
+   "last_seen": "2026-12-11T01:38:48+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 6,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-10T08:14:41+00:00"
+   "last_seen": "2026-12-11T01:38:48+00:00"
   }
  }
 }
