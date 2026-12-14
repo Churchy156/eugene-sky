@@ -14,7 +14,12 @@ EUG=(44.052,-123.087); NEAR_MI=45
 LINKS=dict(eweb='https://www.eweb.org/outages-and-safety/power-outages/power-outage-map',
            epud='https://epud.outagemap.coop/', blachly='https://blachlylane.outagemap.coop/',
            pacific='https://www.pacificpower.net/outages-safety.html')
+try: import n8n_feed as _n8n   # opt-in n8n cache (EUGENE_N8N_BASE); None/inactive -> unchanged direct fetch
+except Exception: _n8n=None
 def _get(u,**k):
+    if _n8n is not None:
+        x=_n8n.intercept(u,k.get('params'))
+        if x is not None: return _n8n.Resp(x)
     r=requests.get(u,headers=UA,timeout=T,**k); r.raise_for_status(); return r
 def _mi(a,b):
     la1,lo1,la2,lo2=map(math.radians,(*a,*b))
