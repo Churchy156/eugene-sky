@@ -10,13 +10,23 @@ UTC = dt.timezone.utc
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = {'User-Agent': 'eugene-sky ringfire (personal research; github.com/Churchy156/eugene-sky)'}
 
+try: import n8n_feed as _n8n   # opt-in n8n cache (EUGENE_N8N_BASE); None/inactive -> unchanged direct fetch
+except Exception: _n8n = None
+
 def get(url, accept=None, t=40, params=None):
+    if _n8n is not None:
+        x = _n8n.intercept(url, params)
+        if isinstance(x, str): return x
     if params: url += ('&' if '?' in url else '?') + urllib.parse.urlencode(params)
     h = dict(UA)
     if accept: h['Accept'] = accept
     with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=t) as r:
         return r.read().decode('utf-8', 'replace')
-def getj(url, accept=None, t=40, params=None): return json.loads(get(url, accept, t, params))
+def getj(url, accept=None, t=40, params=None):
+    if _n8n is not None:
+        x = _n8n.intercept(url, params)
+        if x is not None and not isinstance(x, str): return x
+    return json.loads(get(url, accept, t, params))
 
 # ---------- mask ----------
 _MASK = None

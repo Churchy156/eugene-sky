@@ -20,6 +20,8 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import eq_map, power_feeds as pf, ringfire_core as rf
 import drive_core as dc
+try: import n8n_feed as _n8n   # opt-in n8n cache (EUGENE_N8N_BASE); unset -> exactly the old direct fetches (GitHub Actions never sets it)
+except Exception: _n8n = None
 
 # ======================= THRESHOLDS / SETTINGS =======================
 EUG = (44.052, -123.087)                 # Eugene (lat, lon)
@@ -118,7 +120,9 @@ def f_tsunami():
 def f_nws():
     seen = {}
     for params in ({'area': 'OR'}, {'point': f'{EUG[0]},{EUG[1]}'}, {'zone': NWS_ZONES}):
-        r = pf.requests.get('https://api.weather.gov/alerts/active', params=params, headers=UA, timeout=pf.T); r.raise_for_status()
+        r = _n8n.intercept('https://api.weather.gov/alerts/active', params) if _n8n is not None else None
+        if r is not None: r = _n8n.Resp(r)
+        else: r = pf.requests.get('https://api.weather.gov/alerts/active', params=params, headers=UA, timeout=pf.T); r.raise_for_status()
         for f in r.json()['features']:
             p = f['properties']
             if 'area' in params and NWS_SAME not in (p.get('geocode') or {}).get('SAME', []): continue
@@ -548,6 +552,7 @@ def main():
         print(f'ALERT {mdp} {htp} {att}'); return 0
     if '--test' in a:
         mdp, htp, att = write_alert(fake_items(), suffix='_test'); print(f'ALERT {mdp} {htp} {att}'); return 0
+    if _n8n is not None: _n8n.configure('alerts', logger=log)
     t0 = time.time(); D = fetch_all(); S = load_state()
     sig0 = signature(S); stale = S is None or (NOW - (parse(S.get('updated')) or NOW)).total_seconds() > STATE_REFRESH_H * 3600
     seed = S is None or '--seed' in a
@@ -556,6 +561,7 @@ def main():
     ok = {k: ('fail' if v is None else (','.join(f"{u}:{'fail' if x is None else len(x)}" for u, x in v.items()) if k == 'power' else len(v))) for k, v in D.items()}
     if D.get('trips'): ok['trips'] = ','.join(f"{t['id']}:leave {p['leave']:%m-%d %H:%M}" for t, p in D['trips'])
     log(f"{'SEED' if seed else 'run'} {time.time() - t0:.1f}s feeds={ok} new={len(new)}" + (f" [{'; '.join(headline(i) for i in new)}]" if new else ''))
+    if _n8n is not None and _n8n.active(): log('n8n: ' + _n8n.summary_text())
     if DIRTY_FILE:
         open(DIRTY_FILE, 'w').write('1' if (new or stale or signature(S) != sig0) else '0')
     if new:

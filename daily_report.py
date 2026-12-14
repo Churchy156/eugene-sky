@@ -12,8 +12,16 @@ PT=ZoneInfo('America/Los_Angeles'); HERE=os.path.dirname(os.path.abspath(__file_
 LAT,LON=44.05,-123.09; UA={'User-Agent':'eugene-env daily_report (personal research)'}
 _args=[a for a in sys.argv[1:] if not a.startswith('--')]
 day=pd.Timestamp(_args[0]) if _args else pd.Timestamp(dt.datetime.now(PT).date())
+sys.path.insert(0,os.path.join(HERE,'zip_tools'))
+try:   # opt-in n8n cache (EUGENE_N8N_BASE); only for today's report; unset/inactive -> exactly the old direct fetches
+    import n8n_feed as _n8n
+    _n8n.configure('daily',logger=lambda m: print(m,file=sys.stderr),enabled=(day.date()==dt.datetime.now(PT).date()))
+except Exception: _n8n=None
 out=[f'# Eugene daily outlook — {day:%A %b %d, %Y}', f'_Generated {dt.datetime.now(PT):%Y-%m-%d %H:%M} PT_','']
 def get(url,headers=None,**kw):
+    if _n8n is not None:
+        x=_n8n.intercept(url,kw.get('params'))
+        if x is not None: return _n8n.Resp(x)
     r=requests.get(url,headers={**UA,**(headers or {})},timeout=25,**kw); r.raise_for_status(); return r
 def section(title,fn):
     out.append(f'## {title}')
@@ -360,6 +368,7 @@ section('Weather',weather); section('NWS alerts',alerts); section('Roads (ODOT T
 section('Rivers (NOAA NWPS)',rivers); section('Events & calendar',events); section('Daylight',daylight); section('Space weather (NOAA SWPC)',space)
 section('Earthquakes',earthquakes); section('Ring of Fire (Pacific quakes, volcanoes, tsunami)',ring_of_fire)
 section('Moon & tides',moontide); section('Power & grid',power); section('Markets snapshot',markets); section('Crash risk vs normal',crash)
+if _n8n is not None and _n8n.active(): print('n8n: '+_n8n.summary_text(),file=sys.stderr)
 os.makedirs(os.path.join(HERE,'reports'),exist_ok=True); txt='\n'.join(out)
 open(os.path.join(HERE,'reports',f'outlook_{day.date()}.md'),'w').write(txt); print(txt)
 try:  # HTML email version with the quake map inline (cid:eq_map_DATE.png). Re-run `python zip_tools/eq_map.py html reports/email_DATE.md` after editing the email .md.

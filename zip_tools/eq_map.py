@@ -22,7 +22,13 @@ def _data(name):
         if os.path.exists(p): return json.load(open(p))
     raise FileNotFoundError(name)
 
+try: import n8n_feed as _n8n   # opt-in n8n cache (EUGENE_N8N_BASE); None/inactive -> unchanged direct fetch
+except Exception: _n8n = None
+
 def _get(feed):
+    if _n8n is not None:
+        j = _n8n.intercept(USGS.format(feed))
+        if j is not None: return j['features']
     req = urllib.request.Request(USGS.format(feed), headers={'User-Agent': 'eugene-sky eq_map (personal research)'})
     with urllib.request.urlopen(req, timeout=40) as r: return json.loads(r.read())['features']
 
