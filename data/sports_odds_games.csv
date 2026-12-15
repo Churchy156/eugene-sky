@@ -3885,7 +3885,7 @@ date,sport,host,opponent,opponent_espn,venue,attendance,eid,home_rank,opp_rank,h
 2026-12-12,mens_basketball,UO,Indiana State Sycamores,Indiana State Sycamores,Matthew Knight Arena,4008.0,401926074,99.0,99.0,79.0,65.0,,,,,,,0,14.0,1.0,,,,,,,,0.0,0.0,144.0,,,0.0,0.0,0.0
 2026-12-13,womens_basketball,OSU,Oregon Ducks,Oregon Ducks,Gill Coliseum,4466.0,401918907,99.0,99.0,74.0,72.0,,,,,,,0,2.0,1.0,,,,,,,,1.0,0.0,146.0,,,1.0,0.0,0.0
 2026-12-13,womens_basketball,UO,Oregon Ducks,,Gill Coliseum,4466.0,,,,,,,,,,,,0,,,,,,,,,,,,,,,0.0,,
-2026-12-14,mens_basketball,OSU,Arizona State Sun Devils,Arizona State Sun Devils,Gill Coliseum,,401921737,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
+2026-12-14,mens_basketball,OSU,Arizona State Sun Devils,Arizona State Sun Devils,Gill Coliseum,4034.0,401921737,99.0,99.0,83.0,81.0,,,,,,,0,2.0,1.0,,,,,,,,1.0,0.0,164.0,,,0.0,0.0,0.0
 2026-12-16,mens_basketball,UO,Southern Jaguars,Southern Jaguars,Matthew Knight Arena,,401926075,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2026-12-16,womens_basketball,UO,Portland Pilots,Portland Pilots,Matthew Knight Arena,,401917756,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2026-12-17,mens_basketball,OSU,Cleveland State Vikings,Cleveland State Vikings,Gill Coliseum,,401921172,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
@@ -3894,12 +3894,12 @@ date,sport,host,opponent,opponent_espn,venue,attendance,eid,home_rank,opp_rank,h
 2026-12-30,mens_basketball,OSU,Western Oregon Wolves,Western Oregon Wolves,Gill Coliseum,,401929195,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,1.0,0.0,0.0
 2027-01-05,womens_basketball,UO,Wisconsin Badgers,Wisconsin Badgers,Matthew Knight Arena,,401922080,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-01-06,mens_basketball,OSU,San Diego State Aztecs,San Diego State Aztecs,Gill Coliseum,,401927757,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
-2027-01-06,mens_basketball,UO,Indiana Hoosiers,Indiana Hoosiers,Matthew Knight Arena,,401921783,99.0,15.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
-2027-01-10,mens_basketball,UO,Nebraska Cornhuskers,Nebraska Cornhuskers,Matthew Knight Arena,,401921912,99.0,24.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
+2027-01-06,mens_basketball,UO,Indiana Hoosiers,Indiana Hoosiers,Matthew Knight Arena,,401921783,99.0,13.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
+2027-01-10,mens_basketball,UO,Nebraska Cornhuskers,Nebraska Cornhuskers,Matthew Knight Arena,,401921912,99.0,21.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
 2027-01-13,womens_basketball,OSU,San Diego State Aztecs,San Diego State Aztecs,Gill Coliseum,,401928317,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
-2027-01-16,mens_basketball,OSU,Utah State Aggies,Utah State Aggies,Gill Coliseum,,401927768,99.0,25.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
+2027-01-16,mens_basketball,OSU,Utah State Aggies,Utah State Aggies,Gill Coliseum,,401927768,99.0,18.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
 2027-01-17,womens_basketball,OSU,Washington State Cougars,Washington State Cougars,Gill Coliseum,,401928318,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
-2027-01-17,womens_basketball,UO,Maryland Terrapins,Maryland Terrapins,Matthew Knight Arena,,401922105,99.0,16.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
+2027-01-17,womens_basketball,UO,Maryland Terrapins,Maryland Terrapins,Matthew Knight Arena,,401922105,99.0,19.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
 2027-01-20,womens_basketball,UO,Purdue Boilermakers,Purdue Boilermakers,Matthew Knight Arena,,401922114,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-01-23,mens_basketball,UO,Northwestern Wildcats,Northwestern Wildcats,Matthew Knight Arena,,401921935,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-01-24,mens_basketball,OSU,Gonzaga Bulldogs,Gonzaga Bulldogs,Gill Coliseum,,401927778,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
@@ -3908,19 +3908,19 @@ date,sport,host,opponent,opponent_espn,venue,attendance,eid,home_rank,opp_rank,h
 2027-01-27,womens_basketball,OSU,Boise State Broncos,Boise State Broncos,Gill Coliseum,,401928253,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-01-30,womens_basketball,OSU,Utah State Aggies,Utah State Aggies,Gill Coliseum,,401928319,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-04,mens_basketball,OSU,Boise State Broncos,Boise State Broncos,Gill Coliseum,,401927789,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
-2027-02-04,womens_basketball,UO,Washington Huskies,Washington Huskies,Matthew Knight Arena,,401922150,99.0,16.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
+2027-02-04,womens_basketball,UO,Washington Huskies,Washington Huskies,Matthew Knight Arena,,401922150,99.0,15.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
 2027-02-07,mens_basketball,UO,Washington Huskies,Washington Huskies,Matthew Knight Arena,,401921961,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-10,mens_basketball,OSU,Washington State Cougars,Washington State Cougars,Gill Coliseum,,401927796,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-10,womens_basketball,UO,Indiana Hoosiers,Indiana Hoosiers,Matthew Knight Arena,,401922159,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-11,womens_basketball,OSU,Gonzaga Bulldogs,Gonzaga Bulldogs,Gill Coliseum,,401928306,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-14,mens_basketball,OSU,Texas State Bobcats,Texas State Bobcats,Gill Coliseum,,401927802,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-17,mens_basketball,UO,Maryland Terrapins,Maryland Terrapins,Matthew Knight Arena,,401921979,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
-2027-02-20,mens_basketball,UO,Illinois Fighting Illini,Illinois Fighting Illini,Matthew Knight Arena,,401921984,99.0,2.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
+2027-02-20,mens_basketball,UO,Illinois Fighting Illini,Illinois Fighting Illini,Matthew Knight Arena,,401921984,99.0,1.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
 2027-02-20,womens_basketball,UO,Rutgers Scarlet Knights,Rutgers Scarlet Knights,Matthew Knight Arena,,401922184,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-21,womens_basketball,OSU,Colorado State Rams,Colorado State Rams,Gill Coliseum,,401928277,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-24,mens_basketball,UO,Purdue Boilermakers,Purdue Boilermakers,Matthew Knight Arena,,401921995,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-27,mens_basketball,OSU,Colorado State Rams,Colorado State Rams,Gill Coliseum,,401927815,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-28,womens_basketball,OSU,Texas State Bobcats,Texas State Bobcats,Gill Coliseum,,401928323,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
 2027-02-28,womens_basketball,UO,USC Trojans,USC Trojans,Matthew Knight Arena,,401922208,99.0,4.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
-2027-03-03,mens_basketball,UO,UCLA Bruins,UCLA Bruins,Matthew Knight Arena,,401922007,99.0,12.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
+2027-03-03,mens_basketball,UO,UCLA Bruins,UCLA Bruins,Matthew Knight Arena,,401922007,99.0,9.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,1.0,0.0
 2027-03-06,mens_basketball,OSU,Fresno State Bulldogs,Fresno State Bulldogs,Gill Coliseum,,401927823,99.0,99.0,,,,,,,,,0,,,,,,,,,,,,,,,0.0,0.0,0.0
