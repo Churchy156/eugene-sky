@@ -26,13 +26,6 @@
    "last_seen": "2026-12-10T08:14:41+00:00",
    "refs": [],
    "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.a4c7167b5f2444b8177045d9667fab03bf064e21.001.1": {
-   "event": "Winter Storm Watch",
-   "first_seen": "2026-12-08T20:50:07+00:00",
-   "last_seen": "2026-12-08T20:50:07+00:00",
-   "refs": [],
-   "seeded": false
   }
  },
  "outage": {},
@@ -47,31 +40,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-15T15:47:54+00:00",
+ "updated": "2026-12-16T07:31:27+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-15T15:47:54+00:00"
+   "last_seen": "2026-12-16T07:31:27+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 4,
+   "cust": 2,
    "high": false,
-   "last_seen": "2026-12-15T15:47:54+00:00"
+   "last_seen": "2026-12-16T07:31:27+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-15T15:47:54+00:00"
+   "last_seen": "2026-12-16T07:31:27+00:00"
   },
   "pacific": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-15T15:47:54+00:00"
+   "last_seen": "2026-12-16T07:31:27+00:00"
   }
  }
 }
