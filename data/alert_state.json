@@ -19,6 +19,13 @@
     "urn:oid:2.49.0.1.840.0.b8e44e5d92e152634ca56bdf0e84e27bbe940ba2.001.1"
    ],
    "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.980f31cb3a0585a32ed00c05efbfc061d1b6b7d6.001.1": {
+   "event": "High Surf Advisory",
+   "first_seen": "2026-12-17T18:39:42+00:00",
+   "last_seen": "2026-12-17T18:39:42+00:00",
+   "refs": [],
+   "seeded": false
   }
  },
  "outage": {},
@@ -33,25 +40,25 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-17T13:39:53+00:00",
+ "updated": "2026-12-17T18:39:42+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-17T13:39:53+00:00"
+   "last_seen": "2026-12-17T18:39:42+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-17T13:39:53+00:00"
+   "last_seen": "2026-12-17T18:39:42+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 41,
    "high": false,
-   "last_seen": "2026-12-17T13:39:53+00:00"
+   "last_seen": "2026-12-17T18:39:42+00:00"
   },
   "pacific": {
    "alerted": false,
