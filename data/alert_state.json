@@ -28,23 +28,32 @@
   "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.002.1": {
    "event": "Winter Storm Watch",
    "first_seen": "2026-12-18T01:41:40+00:00",
-   "last_seen": "2026-12-18T01:41:40+00:00",
+   "last_seen": "2026-12-18T07:18:35+00:00",
    "refs": [],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.003.1": {
    "event": "Winter Storm Watch",
    "first_seen": "2026-12-18T01:41:40+00:00",
-   "last_seen": "2026-12-18T01:41:40+00:00",
+   "last_seen": "2026-12-18T07:18:35+00:00",
    "refs": [],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.004.1": {
    "event": "Winter Storm Watch",
    "first_seen": "2026-12-18T01:41:40+00:00",
-   "last_seen": "2026-12-18T01:41:40+00:00",
+   "last_seen": "2026-12-18T07:18:35+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.68e93fda5448409deafc70b9d91f0b32bc7c8f47.002.1"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.eab4420a137cde4a3660140ec56020d489771183.001.1": {
+   "event": "High Surf Advisory",
+   "first_seen": "2026-12-18T07:18:35+00:00",
+   "last_seen": "2026-12-18T07:18:35+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.980f31cb3a0585a32ed00c05efbfc061d1b6b7d6.001.1"
    ],
    "seeded": false
   }
@@ -61,31 +70,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-18T01:41:40+00:00",
+ "updated": "2026-12-18T07:18:35+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-18T01:41:40+00:00"
+   "last_seen": "2026-12-18T07:18:35+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-18T01:41:40+00:00"
+   "last_seen": "2026-12-18T07:18:35+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 7,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-18T01:41:40+00:00"
+   "last_seen": "2026-12-18T07:18:35+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 3,
+   "cust": 4,
    "high": false,
-   "last_seen": "2026-12-18T01:41:40+00:00"
+   "last_seen": "2026-12-18T07:18:35+00:00"
   }
  }
 }
