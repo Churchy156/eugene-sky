@@ -11,6 +11,34 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.4cf5660bec804bd116b4455c074ab563b2e850be.002.1": {
+   "event": "Winter Storm Watch",
+   "first_seen": "2026-12-18T14:03:32+00:00",
+   "last_seen": "2026-12-18T14:03:32+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.002.1"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.4cf5660bec804bd116b4455c074ab563b2e850be.003.1": {
+   "event": "Winter Storm Watch",
+   "first_seen": "2026-12-18T14:03:32+00:00",
+   "last_seen": "2026-12-18T14:03:32+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.003.1"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.4cf5660bec804bd116b4455c074ab563b2e850be.004.1": {
+   "event": "Winter Storm Watch",
+   "first_seen": "2026-12-18T14:03:32+00:00",
+   "last_seen": "2026-12-18T14:03:32+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.68e93fda5448409deafc70b9d91f0b32bc7c8f47.002.1",
+    "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.004.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.68e93fda5448409deafc70b9d91f0b32bc7c8f47.002.1": {
    "event": "Winter Storm Watch",
    "first_seen": "2026-12-17T22:29:46+00:00",
@@ -51,15 +79,33 @@
   "urn:oid:2.49.0.1.840.0.eab4420a137cde4a3660140ec56020d489771183.001.1": {
    "event": "High Surf Advisory",
    "first_seen": "2026-12-18T07:18:35+00:00",
-   "last_seen": "2026-12-18T07:18:35+00:00",
+   "last_seen": "2026-12-18T14:03:32+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.980f31cb3a0585a32ed00c05efbfc061d1b6b7d6.001.1"
    ],
    "seeded": false
   }
  },
- "outage": {},
- "quake": {},
+ "outage": {
+  "eweb:INC 16004961": {
+   "alerted": true,
+   "cust": 131,
+   "first_seen": "2026-12-18T14:03:32+00:00",
+   "last_seen": "2026-12-18T14:03:32+00:00",
+   "peak": 131,
+   "seeded_big": false,
+   "util": "eweb",
+   "where": ""
+  }
+ },
+ "quake": {
+  "us7000u727": {
+   "first_seen": "2026-12-18T14:03:32+00:00",
+   "last_seen": "2026-12-18T14:03:32+00:00",
+   "mag": 7.1,
+   "seeded": false
+  }
+ },
  "seeded_feeds": [
   "quakes",
   "tsunami",
@@ -70,31 +116,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-18T07:18:35+00:00",
+ "updated": "2026-12-18T14:03:32+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-18T07:18:35+00:00"
+   "last_seen": "2026-12-18T14:03:32+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-18T07:18:35+00:00"
+   "last_seen": "2026-12-18T14:03:32+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 131,
    "high": false,
-   "last_seen": "2026-12-18T07:18:35+00:00"
+   "last_seen": "2026-12-18T14:03:32+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 4,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-18T07:18:35+00:00"
+   "last_seen": "2026-12-18T14:03:32+00:00"
   }
  }
 }
