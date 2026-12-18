@@ -11,15 +11,6 @@
    ],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.499a314607a4827fe15767818b56623672d6214f.001.1": {
-   "event": "Winter Storm Warning",
-   "first_seen": "2026-12-11T01:38:48+00:00",
-   "last_seen": "2026-12-11T01:38:48+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.b8e44e5d92e152634ca56bdf0e84e27bbe940ba2.001.1"
-   ],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.68e93fda5448409deafc70b9d91f0b32bc7c8f47.002.1": {
    "event": "Winter Storm Watch",
    "first_seen": "2026-12-17T22:29:46+00:00",
@@ -30,8 +21,31 @@
   "urn:oid:2.49.0.1.840.0.980f31cb3a0585a32ed00c05efbfc061d1b6b7d6.001.1": {
    "event": "High Surf Advisory",
    "first_seen": "2026-12-17T18:39:42+00:00",
-   "last_seen": "2026-12-17T22:29:46+00:00",
+   "last_seen": "2026-12-18T01:41:40+00:00",
    "refs": [],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.002.1": {
+   "event": "Winter Storm Watch",
+   "first_seen": "2026-12-18T01:41:40+00:00",
+   "last_seen": "2026-12-18T01:41:40+00:00",
+   "refs": [],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.003.1": {
+   "event": "Winter Storm Watch",
+   "first_seen": "2026-12-18T01:41:40+00:00",
+   "last_seen": "2026-12-18T01:41:40+00:00",
+   "refs": [],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.d0f3d6739174d6fee6512d667db436ea105dbb13.004.1": {
+   "event": "Winter Storm Watch",
+   "first_seen": "2026-12-18T01:41:40+00:00",
+   "last_seen": "2026-12-18T01:41:40+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.68e93fda5448409deafc70b9d91f0b32bc7c8f47.002.1"
+   ],
    "seeded": false
   }
  },
@@ -47,31 +61,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-17T22:29:46+00:00",
+ "updated": "2026-12-18T01:41:40+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-17T22:29:46+00:00"
+   "last_seen": "2026-12-18T01:41:40+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-17T22:29:46+00:00"
+   "last_seen": "2026-12-18T01:41:40+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 7,
    "high": false,
-   "last_seen": "2026-12-17T22:29:46+00:00"
+   "last_seen": "2026-12-18T01:41:40+00:00"
   },
   "pacific": {
    "alerted": false,
    "cust": 3,
    "high": false,
-   "last_seen": "2026-12-17T22:29:46+00:00"
+   "last_seen": "2026-12-18T01:41:40+00:00"
   }
  }
 }
