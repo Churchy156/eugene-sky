@@ -99,6 +99,39 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.004.1": {
+   "event": "Winter Storm Warning",
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.003.1",
+    "urn:oid:2.49.0.1.840.0.2ed406d925a4d8c16cda308357c9d9f2224ce21d.002.1",
+    "urn:oid:2.49.0.1.840.0.d90ff394f5feb725c560032c63bc126e43d71748.002.1"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.005.1": {
+   "event": "Winter Storm Warning",
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.005.1",
+    "urn:oid:2.49.0.1.840.0.2ed406d925a4d8c16cda308357c9d9f2224ce21d.004.1",
+    "urn:oid:2.49.0.1.840.0.d90ff394f5feb725c560032c63bc126e43d71748.004.1"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.007.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.007.1",
+    "urn:oid:2.49.0.1.840.0.2ed406d925a4d8c16cda308357c9d9f2224ce21d.008.1",
+    "urn:oid:2.49.0.1.840.0.d90ff394f5feb725c560032c63bc126e43d71748.008.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.4cf5660bec804bd116b4455c074ab563b2e850be.002.1": {
    "event": "Winter Storm Watch",
    "first_seen": "2026-12-18T14:03:32+00:00",
@@ -219,7 +252,7 @@
   "urn:oid:2.49.0.1.840.0.96010cd6af74b211641b5b26dc95e847068a4a2f.001.2": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.c5d865a7aa0eda635ab85f87e9441de99693bbba.001.2",
     "urn:oid:2.49.0.1.840.0.c5d865a7aa0eda635ab85f87e9441de99693bbba.002.1"
@@ -447,271 +480,161 @@
   }
  },
  "outage": {
-  "epud:584189": {
-   "alerted": true,
-   "cust": 190,
-   "first_seen": "2026-12-21T00:55:27+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 190,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
-  "epud:584346": {
-   "alerted": true,
-   "cust": 218,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 218,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
-  "epud:584349": {
-   "alerted": true,
-   "cust": 243,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 243,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
   "epud:584512": {
    "alerted": true,
    "cust": 116,
    "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
    "peak": 116,
    "seeded_big": false,
    "util": "epud",
-   "where": "in the Walker area"
+   "where": "in the Dexter area"
   },
-  "epud:584979": {
+  "epud:585744": {
    "alerted": true,
-   "cust": 829,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 829,
+   "cust": 921,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 921,
    "seeded_big": false,
    "util": "epud",
-   "where": "in the Walker area"
+   "where": "in the Dexter area"
   },
-  "epud:584985": {
+  "epud:585757": {
    "alerted": true,
-   "cust": 66,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 66,
+   "cust": 489,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 489,
    "seeded_big": false,
    "util": "epud",
-   "where": "in the Walker area"
+   "where": "in the Dexter area"
   },
-  "epud:585046": {
+  "epud:585786": {
    "alerted": true,
-   "cust": 754,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 754,
+   "cust": 72,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 72,
    "seeded_big": false,
    "util": "epud",
-   "where": "in the Walker area"
+   "where": "in the Dexter area"
   },
-  "epud:585116": {
-   "alerted": true,
-   "cust": 1449,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 1449,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
-  "epud:585117": {
-   "alerted": true,
-   "cust": 1177,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 1177,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
-  "epud:585272": {
-   "alerted": true,
-   "cust": 129,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 129,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
-  "epud:585314": {
-   "alerted": true,
-   "cust": 60,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 60,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
-  "epud:585403": {
-   "alerted": true,
-   "cust": 445,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 445,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
-  "epud:585411": {
-   "alerted": true,
-   "cust": 1343,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 1343,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Walker area"
-  },
-  "epud:585486": {
+  "epud:585791": {
    "alerted": true,
    "cust": 98,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
    "peak": 98,
    "seeded_big": false,
    "util": "epud",
-   "where": "in the Walker area"
+   "where": "in the Dexter area"
   },
-  "epud:585495": {
+  "epud:585795": {
    "alerted": true,
-   "cust": 94,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 94,
+   "cust": 363,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 363,
    "seeded_big": false,
    "util": "epud",
-   "where": "in the Walker area"
+   "where": "in the Dexter area"
   },
-  "eweb:INC 16005035": {
+  "epud:585816": {
    "alerted": true,
-   "cust": 332,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 332,
+   "cust": 55,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 55,
    "seeded_big": false,
-   "util": "eweb",
-   "where": ""
+   "util": "epud",
+   "where": "in the Dexter area"
   },
-  "eweb:INC 16005047": {
+  "epud:585849": {
    "alerted": true,
-   "cust": 321,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 321,
+   "cust": 60,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 60,
    "seeded_big": false,
-   "util": "eweb",
-   "where": ""
-  },
-  "eweb:INC 16005055": {
-   "alerted": true,
-   "cust": 554,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 554,
-   "seeded_big": false,
-   "util": "eweb",
-   "where": ""
-  },
-  "eweb:INC 16005060": {
-   "alerted": true,
-   "cust": 199,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 199,
-   "seeded_big": false,
-   "util": "eweb",
-   "where": ""
-  },
-  "eweb:INC 16005080": {
-   "alerted": true,
-   "cust": 574,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 574,
-   "seeded_big": false,
-   "util": "eweb",
-   "where": ""
+   "util": "epud",
+   "where": "in the Dexter area"
   },
   "pac:43.788,-123.064|01:53 PM on 12/20": {
    "alerted": true,
-   "cust": 64,
+   "cust": 65,
    "first_seen": "2026-12-21T00:55:27+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 64,
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 65,
    "seeded_big": false,
    "util": "pacific",
    "where": "near Cottage Grove (ZIP 97424), 18 mi from Eugene"
   },
-  "pac:43.804,-123.047|05:06 PM on 12/20": {
+  "pac:43.802,-123.066|02:16 AM on 12/21": {
    "alerted": true,
-   "cust": 4249,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 4249,
+   "cust": 445,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 445,
    "seeded_big": false,
    "util": "pacific",
    "where": "near Cottage Grove (ZIP 97424), 17 mi from Eugene"
   },
-  "pac:44.368,-122.780|06:15 PM on 12/20": {
+  "pac:43.804,-123.047|05:09 PM on 12/20": {
    "alerted": true,
-   "cust": 868,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 868,
+   "cust": 1788,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 1788,
    "seeded_big": false,
    "util": "pacific",
-   "where": "near Holley (ZIP 97336, 97327, 97386, 97446), 27 mi from Eugene"
+   "where": "near Cottage Grove (ZIP 97424), 17 mi from Eugene"
+  },
+  "pac:44.354,-122.777|06:15 PM on 12/20": {
+   "alerted": true,
+   "cust": 162,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 162,
+   "seeded_big": false,
+   "util": "pacific",
+   "where": "near Holley (ZIP 97386), 26 mi from Eugene"
   },
   "pac:44.388,-122.724|06:09 PM on 12/20": {
    "alerted": true,
-   "cust": 211,
+   "cust": 126,
    "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
    "peak": 211,
    "seeded_big": false,
    "util": "pacific",
    "where": "near Sweet Home (ZIP 97386), 29 mi from Eugene"
   },
-  "pac:44.390,-122.986|07:40 PM on 12/20": {
-   "alerted": true,
-   "cust": 232,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 232,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Brownsville (ZIP 97327), 24 mi from Eugene"
-  },
   "pac:44.403,-122.724|06:20 PM on 12/20": {
    "alerted": true,
-   "cust": 1022,
+   "cust": 831,
    "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
    "peak": 1022,
    "seeded_big": false,
    "util": "pacific",
    "where": "near Sweet Home (ZIP 97386, 97355), 30 mi from Eugene"
   },
+  "pac:44.404,-122.989|06:03 PM on 12/20": {
+   "alerted": true,
+   "cust": 142,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 142,
+   "seeded_big": false,
+   "util": "pacific",
+   "where": "near Brownsville (ZIP 97327), 25 mi from Eugene"
+  },
   "pac:44.407,-122.687|06:33 PM on 12/20": {
    "alerted": true,
    "cust": 68,
    "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
    "peak": 68,
    "seeded_big": false,
    "util": "pacific",
@@ -721,31 +644,41 @@
    "alerted": true,
    "cust": 353,
    "first_seen": "2026-12-21T00:55:27+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
    "peak": 356,
    "seeded_big": false,
    "util": "pacific",
    "where": "near Sweet Home (ZIP 97345, 97386, 97329), 32 mi from Eugene"
   },
+  "pac:44.492,-122.846|11:23 PM on 12/20": {
+   "alerted": true,
+   "cust": 66,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 66,
+   "seeded_big": false,
+   "util": "pacific",
+   "where": "near Waterloo (ZIP 97355), 33 mi from Eugene"
+  },
   "pac:44.502,-122.888|05:48 PM on 12/20": {
    "alerted": true,
-   "cust": 1595,
+   "cust": 61,
    "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
    "peak": 1595,
    "seeded_big": false,
    "util": "pacific",
-   "where": "near South Lebanon (ZIP 97386, 97355), 33 mi from Eugene"
+   "where": "near South Lebanon (ZIP 97355), 33 mi from Eugene"
   },
-  "pac:44.583,-122.804|06:34 PM on 12/20": {
+  "pac:44.589,-122.744|06:35 PM on 12/20": {
    "alerted": true,
-   "cust": 199,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T06:53:32+00:00",
-   "peak": 199,
+   "cust": 221,
+   "first_seen": "2026-12-21T16:38:20+00:00",
+   "last_seen": "2026-12-21T16:38:20+00:00",
+   "peak": 221,
    "seeded_big": false,
    "util": "pacific",
-   "where": "near Lacomb (ZIP 97355), 39 mi from Eugene"
+   "where": "near Lacomb (ZIP 97374, 97355), 41 mi from Eugene"
   }
  },
  "quake": {
@@ -766,34 +699,33 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-21T06:53:32+00:00",
+ "updated": "2026-12-21T16:38:20+00:00",
  "util": {
   "blachly": {
    "alerted": false,
-   "cust": 11,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-21T06:53:32+00:00"
+   "last_seen": "2026-12-21T16:38:20+00:00"
   },
   "epud": {
    "alerted": true,
    "alerted_cust": 535,
-   "cust": 7589,
+   "cust": 2533,
    "high": true,
-   "last_seen": "2026-12-21T06:53:32+00:00"
+   "last_seen": "2026-12-21T16:38:20+00:00"
   },
   "eweb": {
-   "alerted": true,
-   "alerted_cust": 445,
-   "cust": 2125,
-   "high": true,
-   "last_seen": "2026-12-21T06:53:32+00:00"
+   "alerted": false,
+   "cust": 35,
+   "high": false,
+   "last_seen": "2026-12-21T16:38:20+00:00"
   },
   "pacific": {
    "alerted": true,
    "alerted_cust": 440,
-   "cust": 9179,
+   "cust": 4638,
    "high": true,
-   "last_seen": "2026-12-21T06:53:32+00:00"
+   "last_seen": "2026-12-21T16:38:20+00:00"
   }
  }
 }
