@@ -2,6 +2,37 @@
  "created": "2026-10-28T15:25:40+00:00",
  "drive": {},
  "nws": {
+  "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.003.1": {
+   "event": "Winter Storm Warning",
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.002.1",
+    "urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.006.1",
+    "urn:oid:2.49.0.1.840.0.ab91fd1060246fc91a7e766cf2d16cabffe40bd0.002.1"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.005.1": {
+   "event": "Winter Storm Warning",
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.007.1",
+    "urn:oid:2.49.0.1.840.0.ab91fd1060246fc91a7e766cf2d16cabffe40bd0.004.1"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.007.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.4f70aaee24389dfb67bf4320eeeef7b86701dc96.008.2",
+    "urn:oid:2.49.0.1.840.0.ab91fd1060246fc91a7e766cf2d16cabffe40bd0.007.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.003.1": {
    "event": "Winter Storm Warning",
    "first_seen": "2026-12-18T22:30:03+00:00",
@@ -238,14 +269,14 @@
   "urn:oid:2.49.0.1.840.0.bd4f6ccf2cfb010f152eff9b84f4e3cc912def13.001.2": {
    "event": "High Wind Warning",
    "first_seen": "2026-12-20T21:55:54+00:00",
-   "last_seen": "2026-12-20T21:55:54+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
    "refs": [],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.bd4f6ccf2cfb010f152eff9b84f4e3cc912def13.002.1": {
    "event": "Wind Advisory",
    "first_seen": "2026-12-20T21:55:54+00:00",
-   "last_seen": "2026-12-20T21:55:54+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.4d158ede4c43aee927237e773975cf5be8191d9a.001.2"
    ],
@@ -304,14 +335,14 @@
   "urn:oid:2.49.0.1.840.0.e4358016f29af0f85dccd48161293dc323a368f1.001.1": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-20T21:55:54+00:00",
-   "last_seen": "2026-12-20T21:55:54+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
    "refs": [],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.e4358016f29af0f85dccd48161293dc323a368f1.001.2": {
    "event": "Beach Hazards Statement",
    "first_seen": "2026-12-20T21:55:54+00:00",
-   "last_seen": "2026-12-20T21:55:54+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.51c56ba54de228c6434c64dc31bb8f5ec49cd4c3.001.1"
    ],
@@ -344,15 +375,95 @@
   }
  },
  "outage": {
-  "epud:584133": {
+  "epud:584183": {
+   "alerted": true,
+   "cust": 204,
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "peak": 204,
+   "seeded_big": false,
+   "util": "epud",
+   "where": "in the London area"
+  },
+  "epud:584184": {
+   "alerted": true,
+   "cust": 77,
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "peak": 77,
+   "seeded_big": false,
+   "util": "epud",
+   "where": "in the London area"
+  },
+  "epud:584187": {
+   "alerted": true,
+   "cust": 54,
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "peak": 54,
+   "seeded_big": false,
+   "util": "epud",
+   "where": "in the London area"
+  },
+  "epud:584189": {
+   "alerted": true,
+   "cust": 190,
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "peak": 190,
+   "seeded_big": false,
+   "util": "epud",
+   "where": "in the London area"
+  },
+  "epud:584199": {
    "alerted": true,
    "cust": 489,
-   "first_seen": "2026-12-20T21:55:54+00:00",
-   "last_seen": "2026-12-20T21:55:54+00:00",
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
    "peak": 489,
    "seeded_big": false,
    "util": "epud",
    "where": "in the London area"
+  },
+  "eweb:INC 16004983": {
+   "alerted": true,
+   "cust": 82,
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "peak": 82,
+   "seeded_big": false,
+   "util": "eweb",
+   "where": ""
+  },
+  "eweb:INC 16004986": {
+   "alerted": true,
+   "cust": 329,
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "peak": 329,
+   "seeded_big": false,
+   "util": "eweb",
+   "where": ""
+  },
+  "pac:43.788,-123.064|01:53 PM on 12/20": {
+   "alerted": true,
+   "cust": 64,
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "peak": 64,
+   "seeded_big": false,
+   "util": "pacific",
+   "where": "near Cottage Grove (ZIP 97424), 18 mi from Eugene"
+  },
+  "pac:44.408,-122.670|04:35 PM on 12/20": {
+   "alerted": true,
+   "cust": 356,
+   "first_seen": "2026-12-21T00:55:27+00:00",
+   "last_seen": "2026-12-21T00:55:27+00:00",
+   "peak": 356,
+   "seeded_big": false,
+   "util": "pacific",
+   "where": "near Sweet Home (ZIP 97345, 97329, 97386), 32 mi from Eugene"
   }
  },
  "quake": {
@@ -373,32 +484,34 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-20T21:55:54+00:00",
+ "updated": "2026-12-21T00:55:27+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-20T21:55:54+00:00"
+   "last_seen": "2026-12-21T00:55:27+00:00"
   },
   "epud": {
    "alerted": true,
    "alerted_cust": 535,
-   "cust": 535,
+   "cust": 1141,
    "high": true,
-   "last_seen": "2026-12-20T21:55:54+00:00"
+   "last_seen": "2026-12-21T00:55:27+00:00"
   },
   "eweb": {
-   "alerted": false,
-   "cust": 0,
-   "high": false,
-   "last_seen": "2026-12-20T21:55:54+00:00"
+   "alerted": true,
+   "alerted_cust": 445,
+   "cust": 445,
+   "high": true,
+   "last_seen": "2026-12-21T00:55:27+00:00"
   },
   "pacific": {
-   "alerted": false,
-   "cust": 2,
-   "high": false,
-   "last_seen": "2026-12-20T21:55:54+00:00"
+   "alerted": true,
+   "alerted_cust": 440,
+   "cust": 440,
+   "high": true,
+   "last_seen": "2026-12-21T00:55:27+00:00"
   }
  }
 }
