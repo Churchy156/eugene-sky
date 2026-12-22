@@ -551,67 +551,37 @@
    "alerted": true,
    "cust": 61,
    "first_seen": "2026-12-21T23:15:17+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
+   "last_seen": "2026-12-22T18:00:28+00:00",
    "peak": 61,
    "seeded_big": false,
    "util": "epud",
-   "where": "in the Dale Kuni area"
+   "where": "in the London area"
   },
-  "pac:44.354,-122.777|06:15 PM on 12/20": {
+  "epud:586225": {
    "alerted": true,
-   "cust": 104,
-   "first_seen": "2026-12-21T16:38:20+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
-   "peak": 162,
+   "cust": 468,
+   "first_seen": "2026-12-22T18:00:28+00:00",
+   "last_seen": "2026-12-22T18:00:28+00:00",
+   "peak": 468,
    "seeded_big": false,
-   "util": "pacific",
-   "where": "near Holley (ZIP 97386), 26 mi from Eugene"
+   "util": "epud",
+   "where": "in the London area"
   },
-  "pac:44.388,-122.724|06:09 PM on 12/20": {
+  "pac:44.388,-122.724|06:14 PM on 12/20": {
    "alerted": true,
-   "cust": 127,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
-   "peak": 211,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Sweet Home (ZIP 97386), 29 mi from Eugene"
-  },
-  "pac:44.399,-122.746|06:15 PM on 12/20": {
-   "alerted": true,
-   "cust": 57,
-   "first_seen": "2026-12-21T23:15:17+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
-   "peak": 57,
+   "cust": 453,
+   "first_seen": "2026-12-22T18:00:28+00:00",
+   "last_seen": "2026-12-22T18:00:28+00:00",
+   "peak": 453,
    "seeded_big": false,
    "util": "pacific",
    "where": "near Sweet Home (ZIP 97386), 29 mi from Eugene"
-  },
-  "pac:44.403,-122.724|06:23 PM on 12/20": {
-   "alerted": true,
-   "cust": 509,
-   "first_seen": "2026-12-21T23:15:17+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
-   "peak": 831,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Sweet Home (ZIP 97386, 97355), 30 mi from Eugene"
-  },
-  "pac:44.404,-122.989|06:03 PM on 12/20": {
-   "alerted": true,
-   "cust": 142,
-   "first_seen": "2026-12-21T16:38:20+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
-   "peak": 142,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Brownsville (ZIP 97327), 25 mi from Eugene"
   },
   "pac:44.407,-122.687|06:33 PM on 12/20": {
    "alerted": true,
    "cust": 67,
    "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
+   "last_seen": "2026-12-22T18:00:28+00:00",
    "peak": 68,
    "seeded_big": false,
    "util": "pacific",
@@ -619,43 +589,23 @@
   },
   "pac:44.408,-122.670|04:35 PM on 12/20": {
    "alerted": true,
-   "cust": 353,
+   "cust": 245,
    "first_seen": "2026-12-21T00:55:27+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
+   "last_seen": "2026-12-22T18:00:28+00:00",
    "peak": 356,
    "seeded_big": false,
    "util": "pacific",
    "where": "near Sweet Home (ZIP 97345, 97386, 97329), 32 mi from Eugene"
   },
-  "pac:44.492,-122.846|11:23 PM on 12/20": {
-   "alerted": true,
-   "cust": 136,
-   "first_seen": "2026-12-21T16:38:20+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
-   "peak": 136,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Waterloo (ZIP 97355), 33 mi from Eugene"
-  },
   "pac:44.502,-122.888|05:48 PM on 12/20": {
    "alerted": true,
    "cust": 61,
    "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
+   "last_seen": "2026-12-22T18:00:28+00:00",
    "peak": 1595,
    "seeded_big": false,
    "util": "pacific",
    "where": "near South Lebanon (ZIP 97355), 33 mi from Eugene"
-  },
-  "pac:44.589,-122.744|06:35 PM on 12/20": {
-   "alerted": true,
-   "cust": 221,
-   "first_seen": "2026-12-21T16:38:20+00:00",
-   "last_seen": "2026-12-22T03:57:47+00:00",
-   "peak": 221,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Lacomb (ZIP 97374, 97355), 41 mi from Eugene"
   }
  },
  "quake": {
@@ -676,33 +626,33 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-22T03:57:47+00:00",
+ "updated": "2026-12-22T18:00:28+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-22T03:57:47+00:00"
+   "last_seen": "2026-12-22T18:00:28+00:00"
   },
   "epud": {
    "alerted": true,
    "alerted_cust": 535,
-   "cust": 220,
+   "cust": 635,
    "high": true,
-   "last_seen": "2026-12-22T03:57:47+00:00"
+   "last_seen": "2026-12-22T18:00:28+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-22T03:57:47+00:00"
+   "last_seen": "2026-12-22T18:00:28+00:00"
   },
   "pacific": {
    "alerted": true,
    "alerted_cust": 440,
-   "cust": 1964,
+   "cust": 1042,
    "high": true,
-   "last_seen": "2026-12-22T03:57:47+00:00"
+   "last_seen": "2026-12-22T18:00:28+00:00"
   }
  }
 }
