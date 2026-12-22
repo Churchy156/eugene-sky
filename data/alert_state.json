@@ -89,6 +89,20 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.1dc43f3be37031a4ba0d0cd6d8dfd9175c3b3971.001.1": {
+   "event": "High Wind Watch",
+   "first_seen": "2026-12-22T22:58:09+00:00",
+   "last_seen": "2026-12-22T22:58:09+00:00",
+   "refs": [],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.21fae59a6aad1d0f79c9634f2106ff65e3e43f62.004.2": {
+   "event": "Coastal Flood Advisory",
+   "first_seen": "2026-12-22T22:58:09+00:00",
+   "last_seen": "2026-12-22T22:58:09+00:00",
+   "refs": [],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.003.1": {
    "event": "Winter Storm Warning",
    "first_seen": "2026-12-18T22:30:03+00:00",
@@ -281,6 +295,13 @@
    "refs": [
     "urn:oid:2.49.0.1.840.0.7b135470c0a7b8b028cf678e6ad74e36315700ce.001.1"
    ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.944536cf157b7d06d7f1b45d224ed66a2cc50e74.002.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-22T22:58:09+00:00",
+   "last_seen": "2026-12-22T22:58:09+00:00",
+   "refs": [],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.96010cd6af74b211641b5b26dc95e847068a4a2f.001.2": {
@@ -547,65 +568,15 @@
   }
  },
  "outage": {
-  "epud:585937": {
-   "alerted": true,
-   "cust": 61,
-   "first_seen": "2026-12-21T23:15:17+00:00",
-   "last_seen": "2026-12-22T18:00:28+00:00",
-   "peak": 61,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the London area"
-  },
-  "epud:586225": {
-   "alerted": true,
-   "cust": 468,
-   "first_seen": "2026-12-22T18:00:28+00:00",
-   "last_seen": "2026-12-22T18:00:28+00:00",
-   "peak": 468,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the London area"
-  },
-  "pac:44.388,-122.724|06:14 PM on 12/20": {
-   "alerted": true,
-   "cust": 453,
-   "first_seen": "2026-12-22T18:00:28+00:00",
-   "last_seen": "2026-12-22T18:00:28+00:00",
-   "peak": 453,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Sweet Home (ZIP 97386), 29 mi from Eugene"
-  },
-  "pac:44.407,-122.687|06:33 PM on 12/20": {
-   "alerted": true,
-   "cust": 67,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-22T18:00:28+00:00",
-   "peak": 68,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Sweet Home (ZIP 97386), 32 mi from Eugene"
-  },
   "pac:44.408,-122.670|04:35 PM on 12/20": {
    "alerted": true,
-   "cust": 245,
+   "cust": 248,
    "first_seen": "2026-12-21T00:55:27+00:00",
-   "last_seen": "2026-12-22T18:00:28+00:00",
+   "last_seen": "2026-12-22T22:58:09+00:00",
    "peak": 356,
    "seeded_big": false,
    "util": "pacific",
    "where": "near Sweet Home (ZIP 97345, 97386, 97329), 32 mi from Eugene"
-  },
-  "pac:44.502,-122.888|05:48 PM on 12/20": {
-   "alerted": true,
-   "cust": 61,
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-22T18:00:28+00:00",
-   "peak": 1595,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near South Lebanon (ZIP 97355), 33 mi from Eugene"
   }
  },
  "quake": {
@@ -626,33 +597,32 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-22T18:00:28+00:00",
+ "updated": "2026-12-22T22:58:09+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-22T18:00:28+00:00"
+   "last_seen": "2026-12-22T22:58:09+00:00"
   },
   "epud": {
-   "alerted": true,
-   "alerted_cust": 535,
-   "cust": 635,
-   "high": true,
-   "last_seen": "2026-12-22T18:00:28+00:00"
+   "alerted": false,
+   "cust": 68,
+   "high": false,
+   "last_seen": "2026-12-22T22:58:09+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-22T18:00:28+00:00"
+   "last_seen": "2026-12-22T22:58:09+00:00"
   },
   "pacific": {
    "alerted": true,
    "alerted_cust": 440,
-   "cust": 1042,
+   "cust": 342,
    "high": true,
-   "last_seen": "2026-12-22T18:00:28+00:00"
+   "last_seen": "2026-12-22T22:58:09+00:00"
   }
  }
 }
