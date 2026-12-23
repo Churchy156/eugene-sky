@@ -99,7 +99,7 @@
   "urn:oid:2.49.0.1.840.0.21fae59a6aad1d0f79c9634f2106ff65e3e43f62.004.2": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-22T22:58:09+00:00",
-   "last_seen": "2026-12-23T03:12:17+00:00",
+   "last_seen": "2026-12-23T10:21:46+00:00",
    "refs": [],
    "seeded": false
   },
@@ -281,6 +281,13 @@
    "refs": [],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.7443b0b884cac1084bd8ddf7a3d47d9e5fbbd963.001.2": {
+   "event": "High Wind Warning",
+   "first_seen": "2026-12-23T10:21:46+00:00",
+   "last_seen": "2026-12-23T10:21:46+00:00",
+   "refs": [],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.7b135470c0a7b8b028cf678e6ad74e36315700ce.001.1": {
    "event": "High Wind Watch",
    "first_seen": "2026-12-19T06:56:01+00:00",
@@ -406,6 +413,15 @@
    "last_seen": "2026-12-21T00:55:27+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.4d158ede4c43aee927237e773975cf5be8191d9a.001.2"
+   ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.cdd0aee2de920e6733394775de0754fc42fbb94c.003.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-23T10:21:46+00:00",
+   "last_seen": "2026-12-23T10:21:46+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.944536cf157b7d06d7f1b45d224ed66a2cc50e74.002.1"
    ],
    "seeded": false
   },
@@ -568,21 +584,11 @@
   }
  },
  "outage": {
-  "eweb:INC 16005139": {
-   "alerted": true,
-   "cust": 60,
-   "first_seen": "2026-12-23T03:12:17+00:00",
-   "last_seen": "2026-12-23T03:12:17+00:00",
-   "peak": 60,
-   "seeded_big": false,
-   "util": "eweb",
-   "where": ""
-  },
   "pac:44.408,-122.670|04:35 PM on 12/20": {
    "alerted": true,
    "cust": 200,
    "first_seen": "2026-12-21T00:55:27+00:00",
-   "last_seen": "2026-12-23T03:12:17+00:00",
+   "last_seen": "2026-12-23T10:21:46+00:00",
    "peak": 356,
    "seeded_big": false,
    "util": "pacific",
@@ -607,32 +613,32 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-23T03:12:17+00:00",
+ "updated": "2026-12-23T10:21:46+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-23T03:12:17+00:00"
+   "last_seen": "2026-12-23T10:21:46+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 40,
+   "cust": 9,
    "high": false,
-   "last_seen": "2026-12-23T03:12:17+00:00"
+   "last_seen": "2026-12-23T10:21:46+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 60,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-23T03:12:17+00:00"
+   "last_seen": "2026-12-23T10:21:46+00:00"
   },
   "pacific": {
    "alerted": true,
    "alerted_cust": 440,
-   "cust": 233,
+   "cust": 212,
    "high": true,
-   "last_seen": "2026-12-23T03:12:17+00:00"
+   "last_seen": "2026-12-23T10:21:46+00:00"
   }
  }
 }
