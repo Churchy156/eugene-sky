@@ -92,14 +92,14 @@
   "urn:oid:2.49.0.1.840.0.1dc43f3be37031a4ba0d0cd6d8dfd9175c3b3971.001.1": {
    "event": "High Wind Watch",
    "first_seen": "2026-12-22T22:58:09+00:00",
-   "last_seen": "2026-12-22T22:58:09+00:00",
+   "last_seen": "2026-12-23T03:12:17+00:00",
    "refs": [],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.21fae59a6aad1d0f79c9634f2106ff65e3e43f62.004.2": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-22T22:58:09+00:00",
-   "last_seen": "2026-12-22T22:58:09+00:00",
+   "last_seen": "2026-12-23T03:12:17+00:00",
    "refs": [],
    "seeded": false
   },
@@ -300,7 +300,7 @@
   "urn:oid:2.49.0.1.840.0.944536cf157b7d06d7f1b45d224ed66a2cc50e74.002.1": {
    "event": "Winter Weather Advisory",
    "first_seen": "2026-12-22T22:58:09+00:00",
-   "last_seen": "2026-12-22T22:58:09+00:00",
+   "last_seen": "2026-12-23T03:12:17+00:00",
    "refs": [],
    "seeded": false
   },
@@ -568,15 +568,25 @@
   }
  },
  "outage": {
+  "eweb:INC 16005139": {
+   "alerted": true,
+   "cust": 60,
+   "first_seen": "2026-12-23T03:12:17+00:00",
+   "last_seen": "2026-12-23T03:12:17+00:00",
+   "peak": 60,
+   "seeded_big": false,
+   "util": "eweb",
+   "where": ""
+  },
   "pac:44.408,-122.670|04:35 PM on 12/20": {
    "alerted": true,
-   "cust": 248,
+   "cust": 200,
    "first_seen": "2026-12-21T00:55:27+00:00",
-   "last_seen": "2026-12-22T22:58:09+00:00",
+   "last_seen": "2026-12-23T03:12:17+00:00",
    "peak": 356,
    "seeded_big": false,
    "util": "pacific",
-   "where": "near Sweet Home (ZIP 97345, 97386, 97329), 32 mi from Eugene"
+   "where": "near Sweet Home (ZIP 97345, 97329, 97386), 32 mi from Eugene"
   }
  },
  "quake": {
@@ -597,32 +607,32 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-22T22:58:09+00:00",
+ "updated": "2026-12-23T03:12:17+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-22T22:58:09+00:00"
+   "last_seen": "2026-12-23T03:12:17+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 68,
+   "cust": 40,
    "high": false,
-   "last_seen": "2026-12-22T22:58:09+00:00"
+   "last_seen": "2026-12-23T03:12:17+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 60,
    "high": false,
-   "last_seen": "2026-12-22T22:58:09+00:00"
+   "last_seen": "2026-12-23T03:12:17+00:00"
   },
   "pacific": {
    "alerted": true,
    "alerted_cust": 440,
-   "cust": 342,
+   "cust": 233,
    "high": true,
-   "last_seen": "2026-12-22T22:58:09+00:00"
+   "last_seen": "2026-12-23T03:12:17+00:00"
   }
  }
 }
