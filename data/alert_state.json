@@ -116,7 +116,7 @@
   "urn:oid:2.49.0.1.840.0.2b3648326aa456e9cd29a37536162412c6996246.003.1": {
    "event": "Winter Weather Advisory",
    "first_seen": "2026-12-24T09:18:09+00:00",
-   "last_seen": "2026-12-24T09:18:09+00:00",
+   "last_seen": "2026-12-24T16:38:18+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.7fc9952f9c40373c32911b593079bb748adddfe9.003.1"
    ],
@@ -293,6 +293,15 @@
    "refs": [],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.6a93eecd79fceabf1d3882da6d6883dc0b45f8c5.001.1": {
+   "event": "High Wind Warning",
+   "first_seen": "2026-12-24T16:38:18+00:00",
+   "last_seen": "2026-12-24T16:38:18+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.1d0c61502d714d03b4267820fb837117d9500933.001.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.001.1": {
    "event": "Flood Watch",
    "first_seen": "2026-12-20T02:07:18+00:00",
@@ -352,7 +361,7 @@
   "urn:oid:2.49.0.1.840.0.9713373944e74b5fb586626da14aad91af97984e.004.2": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-24T02:31:11+00:00",
-   "last_seen": "2026-12-24T09:18:09+00:00",
+   "last_seen": "2026-12-24T16:38:18+00:00",
    "refs": [],
    "seeded": false
   },
@@ -646,31 +655,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-24T09:18:09+00:00",
+ "updated": "2026-12-24T16:38:18+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-24T09:18:09+00:00"
+   "last_seen": "2026-12-24T16:38:18+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 3,
+   "cust": 4,
    "high": false,
-   "last_seen": "2026-12-24T09:18:09+00:00"
+   "last_seen": "2026-12-24T16:38:18+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-24T09:18:09+00:00"
+   "last_seen": "2026-12-24T16:38:18+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 0,
+   "cust": 33,
    "high": false,
-   "last_seen": "2026-12-24T09:18:09+00:00"
+   "last_seen": "2026-12-24T16:38:18+00:00"
   }
  }
 }
