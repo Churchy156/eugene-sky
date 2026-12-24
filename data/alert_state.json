@@ -361,7 +361,7 @@
   "urn:oid:2.49.0.1.840.0.9713373944e74b5fb586626da14aad91af97984e.004.2": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-24T02:31:11+00:00",
-   "last_seen": "2026-12-24T16:38:18+00:00",
+   "last_seen": "2026-12-24T21:32:02+00:00",
    "refs": [],
    "seeded": false
   },
@@ -585,6 +585,15 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.e0d30b5cd3b490146b026770f5d8a4a933171b76.003.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-24T21:32:02+00:00",
+   "last_seen": "2026-12-24T21:32:02+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.2b3648326aa456e9cd29a37536162412c6996246.003.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.e4358016f29af0f85dccd48161293dc323a368f1.001.1": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-20T21:55:54+00:00",
@@ -636,7 +645,18 @@
    "seeded": false
   }
  },
- "outage": {},
+ "outage": {
+  "epud:586285": {
+   "alerted": true,
+   "cust": 129,
+   "first_seen": "2026-12-24T21:32:02+00:00",
+   "last_seen": "2026-12-24T21:32:02+00:00",
+   "peak": 129,
+   "seeded_big": false,
+   "util": "epud",
+   "where": "in the Marcola area"
+  }
+ },
  "quake": {
   "us7000u727": {
    "first_seen": "2026-12-18T14:03:32+00:00",
@@ -655,31 +675,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-24T16:38:18+00:00",
+ "updated": "2026-12-24T21:32:02+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-24T16:38:18+00:00"
+   "last_seen": "2026-12-24T21:32:02+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 4,
+   "cust": 133,
    "high": false,
-   "last_seen": "2026-12-24T16:38:18+00:00"
+   "last_seen": "2026-12-24T21:32:02+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-24T16:38:18+00:00"
+   "last_seen": "2026-12-24T21:32:02+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 33,
+   "cust": 3,
    "high": false,
-   "last_seen": "2026-12-24T16:38:18+00:00"
+   "last_seen": "2026-12-24T21:32:02+00:00"
   }
  }
 }
