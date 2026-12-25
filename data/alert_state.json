@@ -286,13 +286,6 @@
    "refs": [],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.68e93fda5448409deafc70b9d91f0b32bc7c8f47.002.1": {
-   "event": "Winter Storm Watch",
-   "first_seen": "2026-12-17T22:29:46+00:00",
-   "last_seen": "2026-12-17T22:29:46+00:00",
-   "refs": [],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.6a93eecd79fceabf1d3882da6d6883dc0b45f8c5.001.1": {
    "event": "High Wind Warning",
    "first_seen": "2026-12-24T16:38:18+00:00",
@@ -362,13 +355,6 @@
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-24T02:31:11+00:00",
    "last_seen": "2026-12-24T21:32:02+00:00",
-   "refs": [],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.980f31cb3a0585a32ed00c05efbfc061d1b6b7d6.001.1": {
-   "event": "High Surf Advisory",
-   "first_seen": "2026-12-17T18:39:42+00:00",
-   "last_seen": "2026-12-18T01:41:40+00:00",
    "refs": [],
    "seeded": false
   },
@@ -588,7 +574,7 @@
   "urn:oid:2.49.0.1.840.0.e0d30b5cd3b490146b026770f5d8a4a933171b76.003.1": {
    "event": "Winter Weather Advisory",
    "first_seen": "2026-12-24T21:32:02+00:00",
-   "last_seen": "2026-12-24T21:32:02+00:00",
+   "last_seen": "2026-12-25T01:45:25+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.2b3648326aa456e9cd29a37536162412c6996246.003.1"
    ],
@@ -643,20 +629,18 @@
     "urn:oid:2.49.0.1.840.0.7443b0b884cac1084bd8ddf7a3d47d9e5fbbd963.001.2"
    ],
    "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.fbc7e4e32ced1083c5e423d58c654665f6ee5a3c.004.2": {
+   "event": "Coastal Flood Advisory",
+   "first_seen": "2026-12-25T01:45:25+00:00",
+   "last_seen": "2026-12-25T01:45:25+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.92fe8a4eacb3ac229b134882340a5582abcd6897.004.1"
+   ],
+   "seeded": false
   }
  },
- "outage": {
-  "epud:586285": {
-   "alerted": true,
-   "cust": 129,
-   "first_seen": "2026-12-24T21:32:02+00:00",
-   "last_seen": "2026-12-24T21:32:02+00:00",
-   "peak": 129,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the Marcola area"
-  }
- },
+ "outage": {},
  "quake": {
   "us7000u727": {
    "first_seen": "2026-12-18T14:03:32+00:00",
@@ -675,31 +659,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-24T21:32:02+00:00",
+ "updated": "2026-12-25T01:45:25+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-24T21:32:02+00:00"
+   "last_seen": "2026-12-25T01:45:25+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 133,
+   "cust": 6,
    "high": false,
-   "last_seen": "2026-12-24T21:32:02+00:00"
+   "last_seen": "2026-12-25T01:45:25+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-24T21:32:02+00:00"
+   "last_seen": "2026-12-25T01:45:25+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 3,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-24T21:32:02+00:00"
+   "last_seen": "2026-12-25T01:45:25+00:00"
   }
  }
 }
