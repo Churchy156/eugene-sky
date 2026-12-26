@@ -180,10 +180,20 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.3f1d2d1de8873be25a2dd0252e7cc52b13d0e756.001.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-26T06:58:33+00:00",
+   "last_seen": "2026-12-26T06:58:33+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.223af607d4c5be8437907daa2427edce33bcf7f3.001.2",
+    "urn:oid:2.49.0.1.840.0.223af607d4c5be8437907daa2427edce33bcf7f3.002.2"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.411ff7f48f4b14d4026ddfb3bc1936230bef9785.003.2": {
    "event": "High Surf Advisory",
    "first_seen": "2026-12-26T00:54:47+00:00",
-   "last_seen": "2026-12-26T00:54:47+00:00",
+   "last_seen": "2026-12-26T06:58:33+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.986046c0df0ebd989ca728a481554cb15dfc0aad.003.1"
    ],
@@ -192,7 +202,7 @@
   "urn:oid:2.49.0.1.840.0.411ff7f48f4b14d4026ddfb3bc1936230bef9785.003.3": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-26T00:54:47+00:00",
-   "last_seen": "2026-12-26T00:54:47+00:00",
+   "last_seen": "2026-12-26T06:58:33+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.986046c0df0ebd989ca728a481554cb15dfc0aad.003.2"
    ],
@@ -252,15 +262,6 @@
    "last_seen": "2026-12-20T14:20:21+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.b2682f297baccd8b572010883b683eb81bff4237.001.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.54a44b6f4e293255ab5f0fa97ebac25c791fd17c.001.1": {
-   "event": "High Surf Advisory",
-   "first_seen": "2026-12-18T18:49:22+00:00",
-   "last_seen": "2026-12-19T06:56:01+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.eab4420a137cde4a3660140ec56020d489771183.001.1"
    ],
    "seeded": false
   },
@@ -593,15 +594,29 @@
    "seeded": false
   }
  },
- "outage": {},
- "quake": {
-  "us7000u727": {
-   "first_seen": "2026-12-18T14:03:32+00:00",
-   "last_seen": "2026-12-19T06:56:01+00:00",
-   "mag": 7.1,
-   "seeded": false
+ "outage": {
+  "pac:44.395,-122.664|09:56 PM on 12/25": {
+   "alerted": true,
+   "cust": 53,
+   "first_seen": "2026-12-26T06:58:33+00:00",
+   "last_seen": "2026-12-26T06:58:33+00:00",
+   "peak": 53,
+   "seeded_big": false,
+   "util": "pacific",
+   "where": "near Sweet Home (ZIP 97386), 32 mi from Eugene"
+  },
+  "pac:44.399,-122.483|10:24 PM on 12/25": {
+   "alerted": true,
+   "cust": 63,
+   "first_seen": "2026-12-26T06:58:33+00:00",
+   "last_seen": "2026-12-26T06:58:33+00:00",
+   "peak": 63,
+   "seeded_big": false,
+   "util": "pacific",
+   "where": "near Cascadia (ZIP 97345, 97329), 38 mi from Eugene"
   }
  },
+ "quake": {},
  "seeded_feeds": [
   "quakes",
   "tsunami",
@@ -612,31 +627,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-26T00:54:47+00:00",
+ "updated": "2026-12-26T06:58:33+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-26T00:54:47+00:00"
+   "last_seen": "2026-12-26T06:58:33+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 7,
    "high": false,
-   "last_seen": "2026-12-26T00:54:47+00:00"
+   "last_seen": "2026-12-26T06:58:33+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 1,
    "high": false,
-   "last_seen": "2026-12-26T00:54:47+00:00"
+   "last_seen": "2026-12-26T06:58:33+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 18,
+   "cust": 116,
    "high": false,
-   "last_seen": "2026-12-26T00:54:47+00:00"
+   "last_seen": "2026-12-26T06:58:33+00:00"
   }
  }
 }
