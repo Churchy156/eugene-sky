@@ -316,7 +316,7 @@
   "urn:oid:2.49.0.1.840.0.8d3cc3d495980ab5a361016543cca0103850b9b6.001.1": {
    "event": "Winter Weather Advisory",
    "first_seen": "2026-12-26T18:48:38+00:00",
-   "last_seen": "2026-12-26T18:48:38+00:00",
+   "last_seen": "2026-12-26T22:29:42+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.3f1d2d1de8873be25a2dd0252e7cc52b13d0e756.001.1"
    ],
@@ -379,36 +379,6 @@
    "first_seen": "2026-12-19T20:27:58+00:00",
    "last_seen": "2026-12-20T07:59:39+00:00",
    "refs": [],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1": {
-   "event": "Winter Storm Warning",
-   "first_seen": "2026-12-19T06:56:01+00:00",
-   "last_seen": "2026-12-19T20:27:58+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.ca389626af2f21f7b1cccc322c9d0826e67881f6.002.2",
-    "urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.003.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.004.1": {
-   "event": "Winter Storm Warning",
-   "first_seen": "2026-12-19T06:56:01+00:00",
-   "last_seen": "2026-12-19T20:27:58+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.ca389626af2f21f7b1cccc322c9d0826e67881f6.003.2",
-    "urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.004.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.005.1": {
-   "event": "Winter Storm Watch",
-   "first_seen": "2026-12-19T06:56:01+00:00",
-   "last_seen": "2026-12-19T20:27:58+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.ca389626af2f21f7b1cccc322c9d0826e67881f6.005.1",
-    "urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.006.1"
-   ],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.bd4f6ccf2cfb010f152eff9b84f4e3cc912def13.001.2": {
@@ -494,6 +464,20 @@
    "refs": [
     "urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.005.1"
    ],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.d5f27e6bb8d31a27757dc1b976b8b92058f3f95d.004.1": {
+   "event": "Coastal Flood Advisory",
+   "first_seen": "2026-12-26T22:29:42+00:00",
+   "last_seen": "2026-12-26T22:29:42+00:00",
+   "refs": [],
+   "seeded": false
+  },
+  "urn:oid:2.49.0.1.840.0.d5f27e6bb8d31a27757dc1b976b8b92058f3f95d.004.2": {
+   "event": "High Surf Advisory",
+   "first_seen": "2026-12-26T22:29:42+00:00",
+   "last_seen": "2026-12-26T22:29:42+00:00",
+   "refs": [],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.d90ff394f5feb725c560032c63bc126e43d71748.002.1": {
@@ -592,31 +576,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-26T18:48:38+00:00",
+ "updated": "2026-12-26T22:29:42+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-26T18:48:38+00:00"
+   "last_seen": "2026-12-26T22:29:42+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 9,
    "high": false,
-   "last_seen": "2026-12-26T18:48:38+00:00"
+   "last_seen": "2026-12-26T22:29:42+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 0,
+   "cust": 1,
    "high": false,
-   "last_seen": "2026-12-26T18:48:38+00:00"
+   "last_seen": "2026-12-26T22:29:42+00:00"
   },
   "pacific": {
    "alerted": false,
    "cust": 3,
    "high": false,
-   "last_seen": "2026-12-26T18:48:38+00:00"
+   "last_seen": "2026-12-26T22:29:42+00:00"
   }
  }
 }
