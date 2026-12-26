@@ -1,0 +1,259 @@
+{
+"built": "2026-12-26T16:26+00:00",
+"states": {
+"IA": {
+"wz": [
+"WZDx: Iowa DOT"
+]
+},
+"MD": {
+"wz": [
+"WZDx: Maryland DOT"
+]
+},
+"FL": {
+"wz": [
+"WZDx: Florida DOT"
+]
+},
+"KY": {
+"wz": [
+"WZDx: Kentucky Transportation Cabinet"
+]
+},
+"WI": {
+"wz": [
+"WZDx: Wisconsin DOT"
+],
+"cam": [
+"WI 511 API"
+]
+},
+"MN": {
+"wz": [
+"WZDx: Minnesota DOT"
+]
+},
+"MO": {
+"wz": [
+"WZDx: Missouri DOT",
+"WZDx: St. Charles County"
+]
+},
+"WA": {
+"wz": [
+"WZDx: Washington State DOT"
+],
+"cam": [
+"WSDOT cameras (ArcGIS)"
+]
+},
+"NJ": {
+"wz": [
+"WZDx: New Jersey Institute of Technology"
+]
+},
+"OK": {
+"wz": [
+"WZDx: Oklahoma DOT"
+]
+},
+"MS": {
+"wz": [
+"WZDx: Mississippi DOT"
+]
+},
+"ND": {
+"wz": [
+"WZDx: North Dakota DOT"
+],
+"cam": [
+"NDDOT travel info (provided as-is)"
+]
+},
+"SD": {
+"wz": [
+"WZDx: South Dakota DOT"
+]
+},
+"NE": {
+"wz": [
+"WZDx: City of Omaha"
+]
+},
+"ID": {
+"wz": [
+"WZDx: Idaho DOT"
+],
+"cam": [
+"ID 511 API"
+]
+},
+"GA": {
+"wz": [
+"WZDx: Georgia DOT"
+]
+},
+"KS": {
+"wz": [
+"WZDx: Kansas DOT"
+]
+},
+"IN": {
+"wz": [
+"WZDx: Indiana DOT"
+]
+},
+"AZ": {
+"wz": [
+"WZDx: Maricopa County DOT"
+]
+},
+"TX": {
+"wz": [
+"WZDx: City of Austin"
+]
+},
+"OR": {
+"wz": [
+"WZDx: ODOT"
+],
+"cam": [
+"ODOT TripCheck"
+],
+"inc": [
+"ODOT TripCheck"
+]
+},
+"CA": {
+"cam": [
+"Caltrans CWWP2"
+],
+"inc": [
+"CHP CAD"
+]
+},
+"IL": {
+"cam": [
+"IDOT Gateway / Travel Midwest (CC BY-SA)"
+]
+}
+},
+"counts": {
+"IA": {
+"cam": 0,
+"inc": 0,
+"wz": 351
+},
+"MD": {
+"cam": 0,
+"inc": 0,
+"wz": 48
+},
+"FL": {
+"cam": 0,
+"inc": 0,
+"wz": 3286
+},
+"KY": {
+"cam": 0,
+"inc": 0,
+"wz": 100
+},
+"WI": {
+"cam": 461,
+"inc": 0,
+"wz": 1412
+},
+"MN": {
+"cam": 0,
+"inc": 0,
+"wz": 41
+},
+"MO": {
+"cam": 0,
+"inc": 0,
+"wz": 392
+},
+"WA": {
+"cam": 1710,
+"inc": 0,
+"wz": 365
+},
+"NJ": {
+"cam": 0,
+"inc": 0,
+"wz": 183
+},
+"OK": {
+"cam": 0,
+"inc": 0,
+"wz": 76
+},
+"MS": {
+"cam": 0,
+"inc": 0,
+"wz": 92
+},
+"ND": {
+"cam": 190,
+"inc": 0,
+"wz": 18
+},
+"SD": {
+"cam": 0,
+"inc": 0,
+"wz": 76
+},
+"NE": {
+"cam": 0,
+"inc": 0,
+"wz": 2691
+},
+"ID": {
+"cam": 458,
+"inc": 0,
+"wz": 835
+},
+"GA": {
+"cam": 0,
+"inc": 0,
+"wz": 1062
+},
+"KS": {
+"cam": 0,
+"inc": 0,
+"wz": 212
+},
+"IN": {
+"cam": 0,
+"inc": 0,
+"wz": 569
+},
+"AZ": {
+"cam": 0,
+"inc": 0,
+"wz": 2101
+},
+"TX": {
+"cam": 0,
+"inc": 0,
+"wz": 3892
+},
+"OR": {
+"cam": 1127,
+"inc": 116,
+"wz": 104
+},
+"CA": {
+"cam": 3455,
+"inc": 102,
+"wz": 0
+},
+"IL": {
+"cam": 3866,
+"inc": 0,
+"wz": 0
+}
+}
+}
