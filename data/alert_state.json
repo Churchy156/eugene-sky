@@ -98,6 +98,17 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.1a935892262c229b0976c1c436a7cfeb0c6ea6fe.002.1": {
+   "event": "High Surf Advisory",
+   "first_seen": "2026-12-27T07:52:29+00:00",
+   "last_seen": "2026-12-27T07:52:29+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.d5f27e6bb8d31a27757dc1b976b8b92058f3f95d.002.2",
+    "urn:oid:2.49.0.1.840.0.d5f27e6bb8d31a27757dc1b976b8b92058f3f95d.003.2",
+    "urn:oid:2.49.0.1.840.0.d5f27e6bb8d31a27757dc1b976b8b92058f3f95d.004.2"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.1d0c61502d714d03b4267820fb837117d9500933.001.1": {
    "event": "High Wind Warning",
    "first_seen": "2026-12-24T02:31:11+00:00",
@@ -304,15 +315,6 @@
    ],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.84a3135241c7ed39b82d7f85ed087ac0be04cd15.001.1": {
-   "event": "High Wind Watch",
-   "first_seen": "2026-12-19T20:27:58+00:00",
-   "last_seen": "2026-12-20T02:07:18+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.7b135470c0a7b8b028cf678e6ad74e36315700ce.001.1"
-   ],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.8d3cc3d495980ab5a361016543cca0103850b9b6.001.1": {
    "event": "Winter Weather Advisory",
    "first_seen": "2026-12-26T18:48:38+00:00",
@@ -381,6 +383,15 @@
    "refs": [],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.b3b7545663cb7c1a317ec54a8cfe49128984448c.001.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-27T07:52:29+00:00",
+   "last_seen": "2026-12-27T07:52:29+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.8d3cc3d495980ab5a361016543cca0103850b9b6.001.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.bd4f6ccf2cfb010f152eff9b84f4e3cc912def13.001.2": {
    "event": "High Wind Warning",
    "first_seen": "2026-12-20T21:55:54+00:00",
@@ -436,33 +447,6 @@
     "urn:oid:2.49.0.1.840.0.9bfa48bb8f11f4e856fa25ac126d268c8a25fa65.006.1",
     "urn:oid:2.49.0.1.840.0.2c9939202e5492b3b259230935d6d1af2a1031b1.006.1",
     "urn:oid:2.49.0.1.840.0.09e55db5a90ba2c9fb550cd4e82838ad7a2d8f63.005.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.004.1": {
-   "event": "Winter Storm Warning",
-   "first_seen": "2026-12-19T23:20:37+00:00",
-   "last_seen": "2026-12-20T02:07:18+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.005.1": {
-   "event": "Winter Storm Warning",
-   "first_seen": "2026-12-19T23:20:37+00:00",
-   "last_seen": "2026-12-20T02:07:18+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.004.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.d22697c405d1a9dc39abd783ed4b275a7dc420f5.007.1": {
-   "event": "Winter Storm Watch",
-   "first_seen": "2026-12-19T23:20:37+00:00",
-   "last_seen": "2026-12-20T02:07:18+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.005.1"
    ],
    "seeded": false
   },
@@ -576,32 +560,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-27T01:50:19+00:00",
+ "updated": "2026-12-27T07:52:29+00:00",
  "util": {
   "blachly": {
-   "alerted": true,
-   "alerted_cust": 53,
-   "cust": 53,
-   "high": true,
-   "last_seen": "2026-12-27T01:50:19+00:00"
+   "alerted": false,
+   "cust": 0,
+   "high": false,
+   "last_seen": "2026-12-27T07:52:29+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 87,
+   "cust": 12,
    "high": false,
-   "last_seen": "2026-12-27T01:50:19+00:00"
+   "last_seen": "2026-12-27T07:52:29+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 2,
+   "cust": 1,
    "high": false,
-   "last_seen": "2026-12-27T01:50:19+00:00"
+   "last_seen": "2026-12-27T07:52:29+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 24,
+   "cust": 2,
    "high": false,
-   "last_seen": "2026-12-27T01:50:19+00:00"
+   "last_seen": "2026-12-27T07:52:29+00:00"
   }
  }
 }
