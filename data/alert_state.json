@@ -2,33 +2,6 @@
  "created": "2026-10-28T15:25:40+00:00",
  "drive": {},
  "nws": {
-  "urn:oid:2.49.0.1.840.0.09e55db5a90ba2c9fb550cd4e82838ad7a2d8f63.002.1": {
-   "event": "Winter Storm Warning",
-   "first_seen": "2026-12-21T23:15:17+00:00",
-   "last_seen": "2026-12-21T23:15:17+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.004.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.09e55db5a90ba2c9fb550cd4e82838ad7a2d8f63.003.1": {
-   "event": "Winter Storm Warning",
-   "first_seen": "2026-12-21T23:15:17+00:00",
-   "last_seen": "2026-12-21T23:15:17+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.005.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.09e55db5a90ba2c9fb550cd4e82838ad7a2d8f63.005.1": {
-   "event": "Winter Weather Advisory",
-   "first_seen": "2026-12-21T23:15:17+00:00",
-   "last_seen": "2026-12-21T23:15:17+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.3e5ed63b3ab28987893dacffeff212106c9666bb.007.1"
-   ],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.11aacf576319e00659db8f5d31335d28182f246a.002.1": {
    "event": "Winter Weather Advisory",
    "first_seen": "2026-12-25T08:10:16+00:00",
@@ -172,16 +145,6 @@
    "refs": [],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.96010cd6af74b211641b5b26dc95e847068a4a2f.001.2": {
-   "event": "Coastal Flood Advisory",
-   "first_seen": "2026-12-21T06:53:32+00:00",
-   "last_seen": "2026-12-21T23:15:17+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.c5d865a7aa0eda635ab85f87e9441de99693bbba.001.2",
-    "urn:oid:2.49.0.1.840.0.c5d865a7aa0eda635ab85f87e9441de99693bbba.002.1"
-   ],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.9713373944e74b5fb586626da14aad91af97984e.004.2": {
    "event": "Coastal Flood Advisory",
    "first_seen": "2026-12-24T02:31:11+00:00",
@@ -282,18 +245,7 @@
    "seeded": false
   }
  },
- "outage": {
-  "epud:586353": {
-   "alerted": true,
-   "cust": 78,
-   "first_seen": "2026-12-28T21:27:44+00:00",
-   "last_seen": "2026-12-28T21:27:44+00:00",
-   "peak": 78,
-   "seeded_big": false,
-   "util": "epud",
-   "where": "in the London area"
-  }
- },
+ "outage": {},
  "quake": {},
  "seeded_feeds": [
   "quakes",
@@ -305,31 +257,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-28T21:27:44+00:00",
+ "updated": "2026-12-29T03:55:15+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-28T21:27:44+00:00"
+   "last_seen": "2026-12-29T03:55:15+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 84,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-28T21:27:44+00:00"
+   "last_seen": "2026-12-29T03:55:15+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 1,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-28T21:27:44+00:00"
+   "last_seen": "2026-12-29T03:55:15+00:00"
   },
   "pacific": {
    "alerted": false,
    "cust": 1,
    "high": false,
-   "last_seen": "2026-12-28T21:27:44+00:00"
+   "last_seen": "2026-12-29T03:55:15+00:00"
   }
  }
 }
