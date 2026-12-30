@@ -117,11 +117,13 @@
    ],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.7443b0b884cac1084bd8ddf7a3d47d9e5fbbd963.001.2": {
-   "event": "High Wind Warning",
-   "first_seen": "2026-12-23T10:21:46+00:00",
-   "last_seen": "2026-12-23T17:29:16+00:00",
-   "refs": [],
+  "urn:oid:2.49.0.1.840.0.72ec3e104dfd47465b5c8dce8cc67e91a7b29124.001.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2026-12-30T21:55:29+00:00",
+   "last_seen": "2026-12-30T21:55:29+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.03b668e9269b4cf3f337cfc23d45db3bb8156ea2.001.1"
+   ],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.7fc9952f9c40373c32911b593079bb748adddfe9.003.1": {
@@ -155,15 +157,6 @@
    "last_seen": "2026-12-27T07:52:29+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.8d3cc3d495980ab5a361016543cca0103850b9b6.001.1"
-   ],
-   "seeded": false
-  },
-  "urn:oid:2.49.0.1.840.0.cdd0aee2de920e6733394775de0754fc42fbb94c.003.1": {
-   "event": "Winter Weather Advisory",
-   "first_seen": "2026-12-23T10:21:46+00:00",
-   "last_seen": "2026-12-23T17:29:16+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.944536cf157b7d06d7f1b45d224ed66a2cc50e74.002.1"
    ],
    "seeded": false
   },
@@ -221,31 +214,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-30T16:20:21+00:00",
+ "updated": "2026-12-30T21:55:29+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-30T16:20:21+00:00"
+   "last_seen": "2026-12-30T21:55:29+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 3,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-30T16:20:21+00:00"
+   "last_seen": "2026-12-30T21:55:29+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-30T16:20:21+00:00"
+   "last_seen": "2026-12-30T21:55:29+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 0,
+   "cust": 45,
    "high": false,
-   "last_seen": "2026-12-30T16:20:21+00:00"
+   "last_seen": "2026-12-30T21:55:29+00:00"
   }
  }
 }
