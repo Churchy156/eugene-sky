@@ -65,7 +65,7 @@
   "urn:oid:2.49.0.1.840.0.2c989f00147ab991bbb4bf6508c82bed0a3a3fbe.001.1": {
    "event": "Winter Weather Advisory",
    "first_seen": "2026-12-29T19:51:17+00:00",
-   "last_seen": "2026-12-29T19:51:17+00:00",
+   "last_seen": "2026-12-30T01:11:54+00:00",
    "refs": [
     "urn:oid:2.49.0.1.840.0.862fb2776771b7cf9ce20658e553b828d56abc02.001.1"
    ],
@@ -214,28 +214,7 @@
    "seeded": false
   }
  },
- "outage": {
-  "eweb:INC 16005196": {
-   "alerted": true,
-   "cust": 957,
-   "first_seen": "2026-12-29T19:51:17+00:00",
-   "last_seen": "2026-12-29T19:51:17+00:00",
-   "peak": 957,
-   "seeded_big": false,
-   "util": "eweb",
-   "where": ""
-  },
-  "pac:44.636,-123.099|09:04 AM on 12/29": {
-   "alerted": true,
-   "cust": 106,
-   "first_seen": "2026-12-29T19:51:17+00:00",
-   "last_seen": "2026-12-29T19:51:17+00:00",
-   "peak": 106,
-   "seeded_big": false,
-   "util": "pacific",
-   "where": "near Albany (ZIP 97321), 40 mi from Eugene"
-  }
- },
+ "outage": {},
  "quake": {},
  "seeded_feeds": [
   "quakes",
@@ -247,32 +226,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-29T19:51:17+00:00",
+ "updated": "2026-12-30T01:11:54+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-29T19:51:17+00:00"
+   "last_seen": "2026-12-30T01:11:54+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-29T19:51:17+00:00"
+   "last_seen": "2026-12-30T01:11:54+00:00"
   },
   "eweb": {
-   "alerted": true,
-   "alerted_cust": 957,
-   "cust": 957,
-   "high": true,
-   "last_seen": "2026-12-29T19:51:17+00:00"
+   "alerted": false,
+   "cust": 0,
+   "high": false,
+   "last_seen": "2026-12-30T01:11:54+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 153,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-29T19:51:17+00:00"
+   "last_seen": "2026-12-30T01:11:54+00:00"
   }
  }
 }
