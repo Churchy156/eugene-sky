@@ -100,11 +100,14 @@
    ],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.9713373944e74b5fb586626da14aad91af97984e.004.2": {
-   "event": "Coastal Flood Advisory",
-   "first_seen": "2026-12-24T02:31:11+00:00",
-   "last_seen": "2026-12-24T21:32:02+00:00",
-   "refs": [],
+  "urn:oid:2.49.0.1.840.0.96fea3dd6866e4b2f70f44021b7bc7bc473c0e72.001.1": {
+   "event": "Beach Hazards Statement",
+   "first_seen": "2026-12-31T22:46:44+00:00",
+   "last_seen": "2026-12-31T22:46:44+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.fa8817f551e75139f35a58e34b479a3fd9a998f6.001.2",
+    "urn:oid:2.49.0.1.840.0.fa8817f551e75139f35a58e34b479a3fd9a998f6.002.1"
+   ],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.b3b7545663cb7c1a317ec54a8cfe49128984448c.001.1": {
@@ -165,18 +168,7 @@
    "seeded": false
   }
  },
- "outage": {
-  "eweb:INC 16005228": {
-   "alerted": true,
-   "cust": 113,
-   "first_seen": "2026-12-31T17:26:18+00:00",
-   "last_seen": "2026-12-31T17:26:18+00:00",
-   "peak": 113,
-   "seeded_big": false,
-   "util": "eweb",
-   "where": ""
-  }
- },
+ "outage": {},
  "quake": {},
  "seeded_feeds": [
   "quakes",
@@ -188,31 +180,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2026-12-31T17:26:18+00:00",
+ "updated": "2026-12-31T22:46:44+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2026-12-31T17:26:18+00:00"
+   "last_seen": "2026-12-31T22:46:44+00:00"
   },
   "epud": {
    "alerted": false,
-   "cust": 2,
+   "cust": 3,
    "high": false,
-   "last_seen": "2026-12-31T17:26:18+00:00"
+   "last_seen": "2026-12-31T22:46:44+00:00"
   },
   "eweb": {
    "alerted": false,
-   "cust": 113,
+   "cust": 0,
    "high": false,
-   "last_seen": "2026-12-31T17:26:18+00:00"
+   "last_seen": "2026-12-31T22:46:44+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 0,
+   "cust": 3,
    "high": false,
-   "last_seen": "2026-12-31T17:26:18+00:00"
+   "last_seen": "2026-12-31T22:46:44+00:00"
   }
  }
 }
