@@ -5564,3 +5564,69 @@ date,sport,level,host,team,opponent,venue,city,state,lat,lon,dist_mi,kickoff_loc
 2027-02-28,womens_basketball,NCAA D1,UO,UO,USC Trojans,Matthew Knight Arena,Eugene,OR,44.0451,-123.0662,1.2,13:00,0,,ESPN team schedule,
 2027-03-03,mens_basketball,NCAA D1,UO,UO,UCLA Bruins,Matthew Knight Arena,Eugene,OR,44.0451,-123.0662,1.2,19:30,0,,ESPN team schedule,
 2027-03-06,mens_basketball,NCAA D1,OSU,OSU,Fresno State Bulldogs,Gill Coliseum,Corvallis,OR,44.5612,-123.2793,36.5,15:30,0,,ESPN team schedule,
+2027-04-06,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864149
+2027-04-07,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864150
+2027-04-08,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864152
+2027-04-09,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864145
+2027-04-10,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864146
+2027-04-11,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,13:05,0,,MLB StatsAPI,864151
+2027-04-21,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864143
+2027-04-22,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864135
+2027-04-23,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864141
+2027-04-24,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,,1,,MLB StatsAPI,864153
+2027-04-24,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864140
+2027-04-25,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,14:05,0,,MLB StatsAPI,864137
+2027-05-04,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864138
+2027-05-05,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864142
+2027-05-06,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864136
+2027-05-07,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864144
+2027-05-08,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864139
+2027-05-09,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,13:05,0,,MLB StatsAPI,864129
+2027-05-19,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864133
+2027-05-20,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864125
+2027-05-21,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864128
+2027-05-22,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,,1,,MLB StatsAPI,864127
+2027-05-22,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864132
+2027-05-23,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,13:05,0,,MLB StatsAPI,864130
+2027-05-25,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864134
+2027-05-26,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864126
+2027-05-27,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864131
+2027-05-28,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864124
+2027-05-29,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864121
+2027-05-30,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,13:05,0,,MLB StatsAPI,864120
+2027-06-15,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864115
+2027-06-16,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864118
+2027-06-17,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864119
+2027-06-18,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864122
+2027-06-19,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864117
+2027-06-20,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,16:05,0,,MLB StatsAPI,864123
+2027-06-29,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864116
+2027-06-30,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864106
+2027-07-01,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864105
+2027-07-02,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864108
+2027-07-03,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864109
+2027-07-04,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Everett AquaSox,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864110
+2027-07-20,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864114
+2027-07-21,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864104
+2027-07-22,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864112
+2027-07-23,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864107
+2027-07-24,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864113
+2027-07-25,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Vancouver Canadians,PK Park,Eugene,OR,44.059,-123.065,1.4,16:05,0,,MLB StatsAPI,864111
+2027-08-03,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864101
+2027-08-04,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864100
+2027-08-05,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864102
+2027-08-06,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864099
+2027-08-07,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864098
+2027-08-08,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Tri-City Dust Devils,PK Park,Eugene,OR,44.059,-123.065,1.4,16:05,0,,MLB StatsAPI,864092
+2027-08-17,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864095
+2027-08-18,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864093
+2027-08-19,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864094
+2027-08-20,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864097
+2027-08-21,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,17:05,0,,MLB StatsAPI,864096
+2027-08-22,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Spokane Indians,PK Park,Eugene,OR,44.059,-123.065,1.4,16:05,0,,MLB StatsAPI,864103
+2027-08-24,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864085
+2027-08-25,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864090
+2027-08-26,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864089
+2027-08-27,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,18:35,0,,MLB StatsAPI,864081
+2027-08-28,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,17:08,0,,MLB StatsAPI,864083
+2027-08-29,minor_league_baseball,MiLB,Eugene Emeralds,Eugene Emeralds,Hillsboro Hops,PK Park,Eugene,OR,44.059,-123.065,1.4,16:05,0,,MLB StatsAPI,864087
