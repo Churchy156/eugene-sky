@@ -11,15 +11,6 @@
    ],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.11aacf576319e00659db8f5d31335d28182f246a.002.1": {
-   "event": "Winter Weather Advisory",
-   "first_seen": "2026-12-25T08:10:16+00:00",
-   "last_seen": "2026-12-25T15:43:07+00:00",
-   "refs": [
-    "urn:oid:2.49.0.1.840.0.e0d30b5cd3b490146b026770f5d8a4a933171b76.003.1"
-   ],
-   "seeded": false
-  },
   "urn:oid:2.49.0.1.840.0.1a935892262c229b0976c1c436a7cfeb0c6ea6fe.002.1": {
    "event": "High Surf Advisory",
    "first_seen": "2026-12-27T07:52:29+00:00",
@@ -119,6 +110,13 @@
    ],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.cd8fa153f421ca5f94f7dfe1954c2a3317b4598e.001.1": {
+   "event": "Beach Hazards Statement",
+   "first_seen": "2027-01-01T18:59:25+00:00",
+   "last_seen": "2027-01-01T18:59:25+00:00",
+   "refs": [],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.d5c21bb948c447061365a03e9eb6a6abd7e3082f.002.1": {
    "event": "Beach Hazards Statement",
    "first_seen": "2026-12-31T02:09:24+00:00",
@@ -162,31 +160,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2027-01-01T11:29:06+00:00",
+ "updated": "2027-01-01T18:59:25+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2027-01-01T11:29:06+00:00"
+   "last_seen": "2027-01-01T18:59:25+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 3,
    "high": false,
-   "last_seen": "2027-01-01T11:29:06+00:00"
+   "last_seen": "2027-01-01T18:59:25+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2027-01-01T11:29:06+00:00"
+   "last_seen": "2027-01-01T18:59:25+00:00"
   },
   "pacific": {
    "alerted": false,
-   "cust": 0,
+   "cust": 3,
    "high": false,
-   "last_seen": "2027-01-01T11:29:06+00:00"
+   "last_seen": "2027-01-01T18:59:25+00:00"
   }
  }
 }
