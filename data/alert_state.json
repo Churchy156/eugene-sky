@@ -22,11 +22,13 @@
    ],
    "seeded": false
   },
-  "urn:oid:2.49.0.1.840.0.223af607d4c5be8437907daa2427edce33bcf7f3.002.2": {
-   "event": "Winter Weather Advisory",
-   "first_seen": "2026-12-25T20:55:27+00:00",
-   "last_seen": "2026-12-26T00:54:47+00:00",
-   "refs": [],
+  "urn:oid:2.49.0.1.840.0.2bff4ef7df40d06f95b780efd45ad9d42d9f2138.001.1": {
+   "event": "Beach Hazards Statement",
+   "first_seen": "2027-01-02T07:03:18+00:00",
+   "last_seen": "2027-01-02T07:03:18+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.cd8fa153f421ca5f94f7dfe1954c2a3317b4598e.001.1"
+   ],
    "seeded": false
   },
   "urn:oid:2.49.0.1.840.0.2c989f00147ab991bbb4bf6508c82bed0a3a3fbe.001.1": {
@@ -133,6 +135,15 @@
    "refs": [],
    "seeded": false
   },
+  "urn:oid:2.49.0.1.840.0.e022ebc392948eb2450d862ec44932f5805043d1.001.1": {
+   "event": "Winter Weather Advisory",
+   "first_seen": "2027-01-02T07:03:18+00:00",
+   "last_seen": "2027-01-02T07:03:18+00:00",
+   "refs": [
+    "urn:oid:2.49.0.1.840.0.fcbb1b727a61e7ac7c088480612c6d4af6fee191.001.1"
+   ],
+   "seeded": false
+  },
   "urn:oid:2.49.0.1.840.0.fa8817f551e75139f35a58e34b479a3fd9a998f6.002.1": {
    "event": "Beach Hazards Statement",
    "first_seen": "2026-12-31T17:26:18+00:00",
@@ -160,31 +171,31 @@
   "power:pacific"
  ],
  "tsunami": {},
- "updated": "2027-01-02T00:34:10+00:00",
+ "updated": "2027-01-02T07:03:18+00:00",
  "util": {
   "blachly": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2027-01-02T00:34:10+00:00"
+   "last_seen": "2027-01-02T07:03:18+00:00"
   },
   "epud": {
    "alerted": false,
    "cust": 3,
    "high": false,
-   "last_seen": "2027-01-02T00:34:10+00:00"
+   "last_seen": "2027-01-02T07:03:18+00:00"
   },
   "eweb": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2027-01-02T00:34:10+00:00"
+   "last_seen": "2027-01-02T07:03:18+00:00"
   },
   "pacific": {
    "alerted": false,
    "cust": 0,
    "high": false,
-   "last_seen": "2027-01-02T00:34:10+00:00"
+   "last_seen": "2027-01-02T07:03:18+00:00"
   }
  }
 }
